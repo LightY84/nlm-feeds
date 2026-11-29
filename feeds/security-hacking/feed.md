@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-11-29
 
+### [Daily OT Security News: November 29, 2026](https://securityboulevard.com/2026/11/daily-ot-security-news-november-29-2026/)
+*Sun, 29 No*
+
+Daily OT Security News: November 29, 2026 Reporting cutoff: 06:00 America/Los_An...
+
+---
+### [Recovery Before Ransom: The CISOs Treating Restoration as a Security Control](https://securityboulevard.com/2026/11/recovery-before-ransom-the-cisos-treating-restoration-as-a-security-control/)
+*Sun, 29 No*
+
+No security program stops every attack. What happens next depends on decisions m...
+
+---
+### [From the Security Team to the Public Playbook: The Security Leaders Sharing What They Know](https://securityboulevard.com/2026/11/from-the-security-team-to-the-public-playbook-the-security-leaders-sharing-what-they-know/)
+*Sun, 29 No*
+
+Some of the most useful security knowledge doesn’t stay inside one organization....
+
+---
+
+## Aggiornamento 2026-11-29
+
 ### [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 *Sun, 29 No*
 
