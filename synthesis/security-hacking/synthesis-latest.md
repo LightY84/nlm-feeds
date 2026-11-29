@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #231
-**Data:** 2026-11-28 | **Ciclo:** 231 | **Articoli analizzati:** 1371
+# Security & Hacking — Sintesi Socratica #232
+**Data:** 2026-11-29 | **Ciclo:** 232 | **Articoli analizzati:** 1377
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **College Board confirms data breach after unauthorized password changes** (N/A)
+- **Microsoft pushes emergency hotpatch to fix Windows Server crashes** (N/A)
+- **New NFS2ROOT Linux flaw can let attackers gain root privileges** (N/A)
+- **Q-Dir and DesktopOK Windows utilities compromised to push Python RAT** (N/A)
+- **Drupal warns of new site takeover flaw exploited in attacks** (N/A)
+- **SAP confirms security incident after suspicious GitHub activity** (N/A)
 - **pCloud confirms password manager hack after suspicious login alerts** (N/A)
 - **Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs** (N/A)
-- **Malwarebytes Antivirus: Get 50% off during Black Friday 2026** (N/A)
-- **New Boston Scientific data breach exposes personal, medical info** (N/A)
-- **Unpatched Cacti zero-day with public PoC gives remote code execution** (N/A)
-- **US Air Force cloud platform reportedly hacked in latest federal breach** (N/A)
-- **Microsoft confirms authentication issues after November updates** (N/A)
-- **Hackers reportedly breached CIA intelligence analysis system** (N/A)
 
 ## Connessioni con Pokefinance
 

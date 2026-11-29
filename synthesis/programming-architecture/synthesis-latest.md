@@ -1,5 +1,5 @@
-# Programming & Architecture — Sintesi Socratica #231
-**Data:** 2026-11-28 | **Ciclo:** 231 | **Articoli analizzati:** 59
+# Programming & Architecture — Sintesi Socratica #232
+**Data:** 2026-11-29 | **Ciclo:** 232 | **Articoli analizzati:** 59
 
 ## Stato attuale della conoscenza
 
