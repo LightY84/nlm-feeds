@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-11-29
+
+### [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
+*Sun, 29 No*
+
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+
+---
+### [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
+*Sun, 29 No*
+
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
+
+---
+### [Cybersecurity Breaches Decoded: The Lessons Behind Five Breach Patterns](https://securityboulevard.com/2026/11/cybersecurity-breaches-decoded-the-lessons-behind-five-breach-patterns/)
+*Sun, 29 No*
+
+Cybersecurity Breaches Decoded is a free, five-chapter ebook that takes recent s...
+
+---
+
 ## Aggiornamento 2026-11-28
 
 ### [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
