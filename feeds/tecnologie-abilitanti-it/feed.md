@@ -1,6 +1,27 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-11-30
+
+### [How to verify your GitLab Duo Agent Platform sandbox rules](https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/)
+*2026-11-30*
+
+AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the filesystem can leak source code, tokens, or data, or pull in a malicious package, putting your projects and credentials at risk.<a href="http...
+
+---
+### [From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno](https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/)
+*Mon, 30 No*
+
+Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...
+
+---
+### [Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC](https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/)
+*Mon, 30 No*
+
+One of KubeVirtBMC&#8217;s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...
+
+---
+
 ## Aggiornamento 2026-11-25
 
 ### [Prove your AI agent guardrails work](https://www.docker.com/blog/prove-your-ai-agent-guardrails-work/)

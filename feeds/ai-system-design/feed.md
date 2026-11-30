@@ -1,6 +1,27 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-11-30
+
+### [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+*Mon, 30 No*
+
+
+
+---
+### [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
+*Mon, 30 No*
+
+
+
+---
+### [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+*Mon, 30 No*
+
+
+
+---
+
 ## Aggiornamento 2026-11-27
 
 ### [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
