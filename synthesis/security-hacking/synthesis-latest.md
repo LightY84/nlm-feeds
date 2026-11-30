@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #232
-**Data:** 2026-11-29 | **Ciclo:** 232 | **Articoli analizzati:** 1377
+# Security & Hacking — Sintesi Socratica #233
+**Data:** 2026-11-30 | **Ciclo:** 233 | **Articoli analizzati:** 1383
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Daily OT Security News: November 29, 2026** (N/A)
+- **Recovery Before Ransom: The CISOs Treating Restoration as a Security Control** (N/A)
+- **From the Security Team to the Public Playbook: The Security Leaders Sharing What They Know** (N/A)
+- **New Balance Japan suffers breach exposing 3.7 million customer records** (N/A)
+- **Webz.io launches self-service dark web APIs with free monthly credits** (N/A)
+- **Cybersecurity Breaches Decoded: The Lessons Behind Five Breach Patterns** (N/A)
 - **College Board confirms data breach after unauthorized password changes** (N/A)
 - **Microsoft pushes emergency hotpatch to fix Windows Server crashes** (N/A)
-- **New NFS2ROOT Linux flaw can let attackers gain root privileges** (N/A)
-- **Q-Dir and DesktopOK Windows utilities compromised to push Python RAT** (N/A)
-- **Drupal warns of new site takeover flaw exploited in attacks** (N/A)
-- **SAP confirms security incident after suspicious GitHub activity** (N/A)
-- **pCloud confirms password manager hack after suspicious login alerts** (N/A)
-- **Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs** (N/A)
 
 ## Connessioni con Pokefinance
 
