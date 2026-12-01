@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #233
-**Data:** 2026-11-30 | **Ciclo:** 233 | **Articoli analizzati:** 226
+# AI & System Design — Sintesi Socratica #234
+**Data:** 2026-12-01 | **Ciclo:** 234 | **Articoli analizzati:** 229
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion** (N/A)
+- **AutoFA: Towards Targeted AI Improvement** (N/A)
+- **Edge AI in wonderland** (N/A)
 - **Taking Trainium3 to the Track: Generating Videos with LTX-2.5** (N/A)
 - **Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference** (N/A)
 - **Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems** (N/A)
 - **Where scientists draw the line on AI agents** (N/A)
 - **An Indic Voice Agent with CUGA** (N/A)
-- **Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000** (N/A)
-- **How to build and maintain an agentic evaluation** (N/A)
-- **Finding faster quantum algorithms with agents and formal verification** (N/A)
 
 ## Connessioni con Pokefinance
 

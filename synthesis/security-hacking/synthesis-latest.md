@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #233
-**Data:** 2026-11-30 | **Ciclo:** 233 | **Articoli analizzati:** 1383
+# Security & Hacking — Sintesi Socratica #234
+**Data:** 2026-12-01 | **Ciclo:** 234 | **Articoli analizzati:** 1389
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **New Google Authenticator update locks iOS 27 users out of accounts** (N/A)
+- **AI agents can cut security corners—and you wouldn’t even notice** (N/A)
+- **Insurance provider Pacific Blue Cross investigates cyberattack** (N/A)
+- **Turnitin confirms student data exposed in education platform breach** (N/A)
+- **German drugstore dm discloses Bazaarvoice customer data breach** (N/A)
+- **Hackers exploit critical WordPress WP Rocket flaw to breach sites** (N/A)
 - **Daily OT Security News: November 29, 2026** (N/A)
 - **Recovery Before Ransom: The CISOs Treating Restoration as a Security Control** (N/A)
-- **From the Security Team to the Public Playbook: The Security Leaders Sharing What They Know** (N/A)
-- **New Balance Japan suffers breach exposing 3.7 million customer records** (N/A)
-- **Webz.io launches self-service dark web APIs with free monthly credits** (N/A)
-- **Cybersecurity Breaches Decoded: The Lessons Behind Five Breach Patterns** (N/A)
-- **College Board confirms data breach after unauthorized password changes** (N/A)
-- **Microsoft pushes emergency hotpatch to fix Windows Server crashes** (N/A)
 
 ## Connessioni con Pokefinance
 
