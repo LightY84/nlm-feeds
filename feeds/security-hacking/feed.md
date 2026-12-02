@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-02
 
+### [Google upgrades Android security and scam protection features](https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/)
+*Wed, 02 De*
+
+Google has announced new Android security and privacy improvements to protect users against online scams, suspicious calls, and social engineering attacks. [...]
+
+---
+### [Canada says AI-driven attack breached its export permit system](https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/)
+*Tue, 01 De*
+
+Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]
+
+---
+### [Why the Service Desk Must Rethink Identity Verification](https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/)
+*Tue, 01 De*
+
+AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]
+
+---
+
+## Aggiornamento 2026-12-02
+
 ### [Docker Sandboxes bug could leak AI API keys via malicious updates](https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/)
 *Tue, 01 De*
 

@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-02
 
+### [Building secure AI agent infrastructure with OpenShell](https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/)
+*Tue, 01 De*
+
+A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...
+
+---
+
+## Aggiornamento 2026-12-02
+
 ### [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/)
 *Tue, 01 De*
 
