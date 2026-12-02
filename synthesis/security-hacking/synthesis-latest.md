@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #234
-**Data:** 2026-12-01 | **Ciclo:** 234 | **Articoli analizzati:** 1389
+# Security & Hacking — Sintesi Socratica #235
+**Data:** 2026-12-02 | **Ciclo:** 235 | **Articoli analizzati:** 1395
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Google upgrades Android security and scam protection features** (N/A)
+- **Canada says AI-driven attack breached its export permit system** (N/A)
+- **Why the Service Desk Must Rethink Identity Verification** (N/A)
+- **Docker Sandboxes bug could leak AI API keys via malicious updates** (N/A)
+- **Fake 2FA and AI apps on Microsoft Store hide backdoors** (N/A)
+- **UK probes suspected AI-powered cyberattack on pensions department** (N/A)
 - **New Google Authenticator update locks iOS 27 users out of accounts** (N/A)
 - **AI agents can cut security corners—and you wouldn’t even notice** (N/A)
-- **Insurance provider Pacific Blue Cross investigates cyberattack** (N/A)
-- **Turnitin confirms student data exposed in education platform breach** (N/A)
-- **German drugstore dm discloses Bazaarvoice customer data breach** (N/A)
-- **Hackers exploit critical WordPress WP Rocket flaw to breach sites** (N/A)
-- **Daily OT Security News: November 29, 2026** (N/A)
-- **Recovery Before Ransom: The CISOs Treating Restoration as a Security Control** (N/A)
 
 ## Connessioni con Pokefinance
 

@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #234
-**Data:** 2026-12-01 | **Ciclo:** 234 | **Articoli analizzati:** 505
+# Tecnologie Abilitanti IT — Sintesi Socratica #235
+**Data:** 2026-12-02 | **Ciclo:** 235 | **Articoli analizzati:** 509
 
 ## Stato attuale della conoscenza
 
@@ -19,17 +19,15 @@
 
 ## Articoli recenti dai feed
 
+- **Building secure AI agent infrastructure with OpenShell** (N/A)
+- **Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention** (N/A)
+- **Announcing Docker VMM GA** (N/A)
+- **Building the Agent Host Protocol for sessions that continue across devices** (N/A)
 - **How to verify your GitLab Duo Agent Platform sandbox rules** (2026-11-30)
   > AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the file
 - **From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno** (N/A)
 - **Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC** (N/A)
 - **Prove your AI agent guardrails work** (N/A)
-- **🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote** (N/A)
-- **GitLab Dedicated: A go-live guide** (2026-11-24)
-  > GitLab Dedicated is a single-tenant SaaS solution that is fully isolated, deployed in your preferred AWS cloud region, and hosted and maintained by Gi
-- **Kubernetes v1.38 Sneak Peek** (N/A)
-- **Java4Shell: GitLab helps find and remediate a critical Java flaw** (2026-11-20)
-  > GitLab has internally assessed the impact of Java4Shell, and concluded it is not exploitable in GitLab-managed infrastructure. Exploitation requires a
 
 ## Connessioni con Pokefinance
 
