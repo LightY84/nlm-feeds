@@ -1,6 +1,32 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-02
+
+### [Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention](https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/)
+*Tue, 01 De*
+
+I work on latency-sensitive AI inference services, where understanding why
+requests slow down matters. CPU utilization is one of the first things I check
+when investigating performance issues. But it doesn't tell me whether workloads
+are waiting for CPU time.
+That distinction made me in...
+
+---
+### [Announcing Docker VMM GA](https://www.docker.com/blog/announcing-docker-vmm-ga/)
+*Tue, 01 De*
+
+Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.
+
+---
+### [Building the Agent Host Protocol for sessions that continue across devices](https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/)
+*Tue, 17 No*
+
+Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.
+The post <a href="https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/...
+
+---
+
 ## Aggiornamento 2026-11-30
 
 ### [How to verify your GitLab Duo Agent Platform sandbox rules](https://about.gitlab.com/blog/verify-duo-agent-platform-sandbox-rules/)
