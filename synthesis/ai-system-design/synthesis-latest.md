@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #235
-**Data:** 2026-12-02 | **Ciclo:** 235 | **Articoli analizzati:** 231
+# AI & System Design — Sintesi Socratica #236
+**Data:** 2026-12-03 | **Ciclo:** 236 | **Articoli analizzati:** 234
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **Evaluating agents entirely on the Hub** (N/A)
+- **Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning** (N/A)
+- **Introducing Gemini 4 Live & Gemini 4 Live Translate** (N/A)
 - **Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments** (N/A)
 - **Delete the Paper, Beat the Authors: Introducing FrontierCS 2** (N/A)
 - **Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion** (N/A)
 - **AutoFA: Towards Targeted AI Improvement** (N/A)
 - **Edge AI in wonderland** (N/A)
-- **Taking Trainium3 to the Track: Generating Videos with LTX-2.5** (N/A)
-- **Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference** (N/A)
-- **Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems** (N/A)
 
 ## Connessioni con Pokefinance
 

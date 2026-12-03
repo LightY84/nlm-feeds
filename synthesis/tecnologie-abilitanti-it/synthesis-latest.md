@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #235
-**Data:** 2026-12-02 | **Ciclo:** 235 | **Articoli analizzati:** 509
+# Tecnologie Abilitanti IT — Sintesi Socratica #236
+**Data:** 2026-12-03 | **Ciclo:** 236 | **Articoli analizzati:** 511
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,8 @@
 
 ## Articoli recenti dai feed
 
+- **Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC** (N/A)
+- **Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead** (N/A)
 - **Building secure AI agent infrastructure with OpenShell** (N/A)
 - **Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention** (N/A)
 - **Announcing Docker VMM GA** (N/A)
@@ -26,8 +28,6 @@
 - **How to verify your GitLab Duo Agent Platform sandbox rules** (2026-11-30)
   > AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the file
 - **From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno** (N/A)
-- **Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC** (N/A)
-- **Prove your AI agent guardrails work** (N/A)
 
 ## Connessioni con Pokefinance
 
