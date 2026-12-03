@@ -1,6 +1,21 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-03
+
+### [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)
+*Wed, 02 De*
+
+
+
+---
+### [Introducing Gemini 4 Live & Gemini 4 Live Translate](https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/)
+*Wed, 18 No*
+
+
+
+---
+
 ## Aggiornamento 2026-12-02
 
 ### [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)
