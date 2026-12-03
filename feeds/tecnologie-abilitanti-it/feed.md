@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-03
 
+### [Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC](https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/)
+*Thu, 03 De*
+
+One of KubeVirtBMC&#8217;s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...
+
+---
+
+## Aggiornamento 2026-12-03
+
 ### [Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead](https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/)
 *Wed, 02 De*
 

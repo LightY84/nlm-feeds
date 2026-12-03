@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-03
 
+### [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)
+*Sat, 28 No*
+
+
+
+---
+
+## Aggiornamento 2026-12-03
+
 ### [Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning](https://huggingface.co/blog/allenai/molmoweb2)
 *Wed, 02 De*
 
