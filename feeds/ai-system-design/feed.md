@@ -1,6 +1,21 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-04
+
+### [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
+*Fri, 04 De*
+
+
+
+---
+### [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3)
+*Thu, 03 De*
+
+
+
+---
+
 ## Aggiornamento 2026-12-03
 
 ### [Evaluating agents entirely on the Hub](https://huggingface.co/blog/agent-evals-on-the-hub)

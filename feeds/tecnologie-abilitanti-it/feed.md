@@ -1,6 +1,27 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-04
+
+### [Docker and the move to post-quantum cryptography](https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/)
+*Fri, 04 De*
+
+On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespread threat. We agree with the direction, and we are speeding up our own work.
+
+---
+### [GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing](https://about.gitlab.com/blog/gitlab-gartner-mq-ast-2026/)
+*2026-12-04*
+
+For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for Ability to Execute and Completeness of Vision.<img alt="Gartner Magic Quadrant for Application Securit...
+
+---
+### [How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock](https://about.gitlab.com/blog/deploy-ai-gateway-duo-agent-platform/)
+*2026-12-04*
+
+Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to infrastructure they do not control. Running models through Amazon Bedrock lets them use approved AWS-hosted models while maintaining control over t...
+
+---
+
 ## Aggiornamento 2026-12-03
 
 ### [Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC](https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/)
