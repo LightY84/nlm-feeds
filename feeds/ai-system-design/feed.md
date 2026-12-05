@@ -1,6 +1,36 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-05
+
+### [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)
+*Sat, 05 De*
+
+Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest,...
+
+---
+### [BAIR at NeurIPS 2026](https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/)
+*Fri, 04 De*
+
+-->
+
+
+
+
+
+
+
+
+<img alt="The NeurIPS logo: an arc of purple, neuron-like connected dots beside the words Neural Information ...
+
+---
+### [Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+*Thu, 03 De*
+
+FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its...
+
+---
+
 ## Aggiornamento 2026-12-04
 
 ### [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
