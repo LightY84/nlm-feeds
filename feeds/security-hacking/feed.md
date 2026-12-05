@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-05
 
+### [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
+*Sat, 05 De*
+
+Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]
+
+---
+### [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
+*Thu, 03 De*
+
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]
+
+---
+### [The Zero Trust Playbook for B2B SaaS: A Short Guide to a Short Book](https://securityboulevard.com/2026/12/the-zero-trust-playbook-for-b2b-saas-a-short-guide-to-a-short-book/)
+*Sat, 05 De*
+
+The Zero Trust Playbook for B2B SaaS is a free ebook for founders, CTOs and firs...
+
+---
+
+## Aggiornamento 2026-12-05
+
 ### [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/)
 *Sat, 05 De*
 

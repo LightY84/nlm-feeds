@@ -3,6 +3,34 @@
 
 ## Aggiornamento 2026-12-05
 
+### [How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)
+*Wed, 02 De*
+
+Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult?
+
+
+
+Unlike standard operations (e.g. pick-and-place...
+
+---
+### [BAIR at CoRL 2026](https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/)
+*Mon, 09 No*
+
+-->
+
+
+
+
+
+
+
+
+<img alt="The CoRL 2026 logo: the letters C, R and L in burnt orange, with the O drawn as a circular emblem of a...
+
+---
+
+## Aggiornamento 2026-12-05
+
 ### [Fantastic ML Discoveries and Where to Find Them](https://bair.berkeley.edu/blog/2026/12/05/fantasticml/)
 *Sat, 05 De*
 
