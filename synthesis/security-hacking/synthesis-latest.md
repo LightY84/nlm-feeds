@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #236
-**Data:** 2026-12-03 | **Ciclo:** 236 | **Articoli analizzati:** 1401
+# Security & Hacking — Sintesi Socratica #237
+**Data:** 2026-12-05 | **Ciclo:** 237 | **Articoli analizzati:** 1407
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Critical JetBrains TeamCity flaw exploited to hijack build agents** (N/A)
+- **Hackers now exploiting critical Veeam flaws patched in August** (N/A)
+- **Woolworths discloses data breach affecting up to 14 million Australians** (N/A)
+- **Vibe hacking: AI lowers the bar for tinkerers and attackers** (N/A)
+- **Hackers use 820 YouTube videos to spread Roblox-themed malware** (N/A)
+- **OpenEMR healthcare software bugs exploited for credential theft** (N/A)
 - **How Attackers Are Adapting ClickFix Into Longer Attack Chains** (N/A)
 - **Zero-Click attacks in Microsoft 365 Copilot enabled data theft** (N/A)
-- **Osaic Wealth data breach impacts personal info of 3.3 million people** (N/A)
-- **UK announces ransomware payment ban for public sector orgs** (N/A)
-- **Microsoft: November Windows updates break Autodesk cloud sync** (N/A)
-- **Port of Rotterdam Authority discloses data breach after cyberattack** (N/A)
-- **Google upgrades Android security and scam protection features** (N/A)
-- **Canada says AI-driven attack breached its export permit system** (N/A)
 
 ## Connessioni con Pokefinance
 

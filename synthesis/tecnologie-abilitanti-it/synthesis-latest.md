@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #236
-**Data:** 2026-12-03 | **Ciclo:** 236 | **Articoli analizzati:** 511
+# Tecnologie Abilitanti IT — Sintesi Socratica #237
+**Data:** 2026-12-05 | **Ciclo:** 237 | **Articoli analizzati:** 516
 
 ## Stato attuale della conoscenza
 
@@ -19,15 +19,17 @@
 
 ## Articoli recenti dai feed
 
+- **GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026** (2026-12-03)
+  > GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe cri
+- **CRI-O ended support for container-level restore** (N/A)
+- **Docker and the move to post-quantum cryptography** (N/A)
+- **GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing** (2026-12-04)
+  > For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for 
+- **How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock** (2026-12-04)
+  > Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to inf
 - **Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC** (N/A)
 - **Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead** (N/A)
 - **Building secure AI agent infrastructure with OpenShell** (N/A)
-- **Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention** (N/A)
-- **Announcing Docker VMM GA** (N/A)
-- **Building the Agent Host Protocol for sessions that continue across devices** (N/A)
-- **How to verify your GitLab Duo Agent Platform sandbox rules** (2026-11-30)
-  > AI agents that run code on your behalf raise an obvious question: What can they reach? An agent that can call any domain or write anywhere on the file
-- **From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno** (N/A)
 
 ## Connessioni con Pokefinance
 
