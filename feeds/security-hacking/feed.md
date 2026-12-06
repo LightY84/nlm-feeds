@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-06
+
+### [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
+*Sun, 06 De*
+
+The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]
+
+---
+### [Monash IVF data breach exposes fertility, patient data](https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/)
+*Sun, 06 De*
+
+Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]
+
+---
+### [The B2B SaaS Founder’s Security Playbook: What to Fix at Each Stage](https://securityboulevard.com/2026/12/the-b2b-saas-founders-security-playbook-what-to-fix-at-each-stage/)
+*Sun, 06 De*
+
+The B2B SaaS Founder's Security Playbook is a free, eight-chapter ebook for foun...
+
+---
+
 ## Aggiornamento 2026-12-05
 
 ### [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/)
