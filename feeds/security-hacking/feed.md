@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-06
 
+### [Principal Financial Group hit by cyberattack, takes systems offline](https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/)
+*Sun, 06 De*
+
+Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]
+
+---
+### [Anthropic, OpenAI say Their AI Models Found Weaknesses in Encryption](https://securityboulevard.com/2026/12/anthropic-openai-say-their-ai-models-found-weaknesses-in-encryption/)
+*Sun, 06 De*
+
+<img alt="AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now" class="attachment-large size-large wp-post-image" height="270" src="https://securityboulevard.com/wp-content/uploads/2026/12/Blog-Maintaining-Security-from-Dynamic-Locations-2000-x-675-1-1024x346...
+
+---
+### [Daily OT Security News: December 06, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-06-2026/)
+*Sun, 06 De*
+
+Daily OT Security News: December 06, 2026 Reporting cutoff: 06:00 PST on Decembe...
+
+---
+
+## Aggiornamento 2026-12-06
+
 ### [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/)
 *Sun, 06 De*
 
