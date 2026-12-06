@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #237
-**Data:** 2026-12-05 | **Ciclo:** 237 | **Articoli analizzati:** 236
+# AI & System Design — Sintesi Socratica #238
+**Data:** 2026-12-06 | **Ciclo:** 238 | **Articoli analizzati:** 241
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference** (N/A)
+- **BAIR at CoRL 2026** (N/A)
+- **Fantastic ML Discoveries and Where to Find Them** (N/A)
+- **BAIR at NeurIPS 2026** (N/A)
+- **Delete the Paper, Beat the Authors: Introducing FrontierCS 2** (N/A)
 - **Ash: a leading Physical AI model built for the edge** (N/A)
 - **Molmo 3: Bringing 3D understanding and grounding to an open vision-language model** (N/A)
 - **Evaluating agents entirely on the Hub** (N/A)
-- **Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning** (N/A)
-- **Introducing Gemini 4 Live & Gemini 4 Live Translate** (N/A)
-- **Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments** (N/A)
-- **Delete the Paper, Beat the Authors: Introducing FrontierCS 2** (N/A)
-- **Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion** (N/A)
 
 ## Connessioni con Pokefinance
 

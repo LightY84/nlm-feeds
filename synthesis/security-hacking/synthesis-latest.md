@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #237
-**Data:** 2026-12-05 | **Ciclo:** 237 | **Articoli analizzati:** 1407
+# Security & Hacking — Sintesi Socratica #238
+**Data:** 2026-12-06 | **Ciclo:** 238 | **Articoli analizzati:** 1413
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Mixpanel discloses new security breach impacting customers** (N/A)
+- **DoorDash discloses data breach caused by AI-powered cyberattack** (N/A)
+- **The Zero Trust Playbook for B2B SaaS: A Short Guide to a Short Book** (N/A)
+- **GL.iNet admits using reverse shells on routers during breach response** (N/A)
+- **G.SKILL website hacked to distribute malware in software downloads** (N/A)
+- **Hackers exploit new Acronis Backup vulnerability in the wild** (N/A)
 - **Critical JetBrains TeamCity flaw exploited to hijack build agents** (N/A)
 - **Hackers now exploiting critical Veeam flaws patched in August** (N/A)
-- **Woolworths discloses data breach affecting up to 14 million Australians** (N/A)
-- **Vibe hacking: AI lowers the bar for tinkerers and attackers** (N/A)
-- **Hackers use 820 YouTube videos to spread Roblox-themed malware** (N/A)
-- **OpenEMR healthcare software bugs exploited for credential theft** (N/A)
-- **How Attackers Are Adapting ClickFix Into Longer Attack Chains** (N/A)
-- **Zero-Click attacks in Microsoft 365 Copilot enabled data theft** (N/A)
 
 ## Connessioni con Pokefinance
 

@@ -1,5 +1,5 @@
-# Programming & Architecture — Sintesi Socratica #237
-**Data:** 2026-12-05 | **Ciclo:** 237 | **Articoli analizzati:** 59
+# Programming & Architecture — Sintesi Socratica #238
+**Data:** 2026-12-06 | **Ciclo:** 238 | **Articoli analizzati:** 60
 
 ## Stato attuale della conoscenza
 
@@ -21,6 +21,8 @@
 
 ## Articoli recenti dai feed
 
+- **Fragments: December  5** (2026-12-05)
+  > I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese 
 - **How Anthropic builds software in 2026 with Katelyn Lesse** (N/A)
 - **Fragments: November 20** (2026-11-20)
   > Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review. Between a typical unhealthy pull request (CodeHeal
@@ -33,7 +35,6 @@
   > It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that ou
 - **Why are good developers so wary of agentic development?** (2026-10-29)
   > TL;DRGood developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by 
-- **Software engineering at Google & CS education with Titus Winters** (N/A)
 
 ## Connessioni con Pokefinance
 
