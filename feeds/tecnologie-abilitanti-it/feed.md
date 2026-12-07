@@ -1,6 +1,15 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-07
+
+### [How to use Docker Sandboxes with Zed and Claude Code](https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/)
+*Mon, 07 De*
+
+Run Claude Code in Zed inside Docker Sandboxes. Connect the sandbox over ACP so the agent builds and runs containers in a microVM, away from your host Docker.
+
+---
+
 ## Aggiornamento 2026-12-04
 
 ### [GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026](https://about.gitlab.com/blog/gitlab-forrester-devops-wave-2026/)
