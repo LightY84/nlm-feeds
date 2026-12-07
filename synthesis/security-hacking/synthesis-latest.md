@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #238
-**Data:** 2026-12-06 | **Ciclo:** 238 | **Articoli analizzati:** 1413
+# Security & Hacking — Sintesi Socratica #239
+**Data:** 2026-12-07 | **Ciclo:** 239 | **Articoli analizzati:** 1419
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Principal Financial Group hit by cyberattack, takes systems offline** (N/A)
+- **Anthropic, OpenAI say Their AI Models Found Weaknesses in Encryption** (N/A)
+- **Daily OT Security News: December 06, 2026** (N/A)
+- **FBI urges automated defenses against AI-powered cyberattacks** (N/A)
+- **Monash IVF data breach exposes fertility, patient data** (N/A)
+- **The B2B SaaS Founder’s Security Playbook: What to Fix at Each Stage** (N/A)
 - **Mixpanel discloses new security breach impacting customers** (N/A)
 - **DoorDash discloses data breach caused by AI-powered cyberattack** (N/A)
-- **The Zero Trust Playbook for B2B SaaS: A Short Guide to a Short Book** (N/A)
-- **GL.iNet admits using reverse shells on routers during breach response** (N/A)
-- **G.SKILL website hacked to distribute malware in software downloads** (N/A)
-- **Hackers exploit new Acronis Backup vulnerability in the wild** (N/A)
-- **Critical JetBrains TeamCity flaw exploited to hijack build agents** (N/A)
-- **Hackers now exploiting critical Veeam flaws patched in August** (N/A)
 
 ## Connessioni con Pokefinance
 
