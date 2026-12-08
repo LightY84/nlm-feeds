@@ -1,6 +1,21 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-08
+
+### [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/)
+*Tue, 08 De*
+
+Run Aider in Docker Sandboxes with a credentials kit that keeps your API key on the host, and use clone mode so agent-written Git hooks never reach your repo.
+
+---
+### [Is your language runtime part of the app or part of the platform?](https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/)
+*Tue, 08 De*
+
+Most of us never question the first line of a Dockerfile. FROM python:3.13 or FROM eclipse-temurin:25 feels like part of the application. But that line quietly decides who owns the runtime, how fast it gets patched,...
+
+---
+
 ## Aggiornamento 2026-12-07
 
 ### [How to use Docker Sandboxes with Zed and Claude Code](https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/)
