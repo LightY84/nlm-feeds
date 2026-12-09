@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #240
-**Data:** 2026-12-08 | **Ciclo:** 240 | **Articoli analizzati:** 517
+# Tecnologie Abilitanti IT — Sintesi Socratica #241
+**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 519
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,8 @@
 
 ## Articoli recenti dai feed
 
+- **How to Use Docker Sandboxes with Aider** (N/A)
+- **Is your language runtime part of the app or part of the platform?** (N/A)
 - **How to use Docker Sandboxes with Zed and Claude Code** (N/A)
 - **GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026** (2026-12-03)
   > GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe cri
@@ -28,8 +30,6 @@
   > For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for 
 - **How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock** (2026-12-04)
   > Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to inf
-- **Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC** (N/A)
-- **Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead** (N/A)
 
 ## Connessioni con Pokefinance
 

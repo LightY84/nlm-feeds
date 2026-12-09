@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #240
-**Data:** 2026-12-08 | **Ciclo:** 240 | **Articoli analizzati:** 1425
+# Security & Hacking — Sintesi Socratica #241
+**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 1431
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **AI-assisted hackers stole auth secrets in Apereo CAS attacks** (N/A)
+- **AGCO cyberattack disrupts manufacturing, delays customer orders** (N/A)
+- **Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days** (N/A)
+- **ExtendThemes supply chain attack creates rogue WordPress admins** (N/A)
+- **Microsoft releases Windows 10 KB5134642 extended security update** (N/A)
+- **Texas Workforce Commission down for days amid account hijack reports** (N/A)
 - **AARP takes systems offline over AI-related security concerns** (N/A)
 - **HashiCorp GitHub breach exposes keys used to publish software** (N/A)
-- **Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem** (N/A)
-- **Hackers flood GitHub with fake Windows apps to spread infostealers** (N/A)
-- **Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach** (N/A)
-- **LG Energy Solution cyberattack disrupts global production** (N/A)
-- **Principal Financial Group hit by cyberattack, takes systems offline** (N/A)
-- **Anthropic, OpenAI say Their AI Models Found Weaknesses in Encryption** (N/A)
 
 ## Connessioni con Pokefinance
 

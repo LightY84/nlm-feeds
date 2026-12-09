@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #240
-**Data:** 2026-12-08 | **Ciclo:** 240 | **Articoli analizzati:** 241
+# AI & System Design — Sintesi Socratica #241
+**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 242
 
 ## Stato attuale della conoscenza
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti dai feed
 
+- **SPECTER3: Embeddings for scientific search and patent retrieval** (N/A)
 - **How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference** (N/A)
 - **BAIR at CoRL 2026** (N/A)
 - **Fantastic ML Discoveries and Where to Find Them** (N/A)
@@ -25,7 +26,6 @@
 - **Delete the Paper, Beat the Authors: Introducing FrontierCS 2** (N/A)
 - **Ash: a leading Physical AI model built for the edge** (N/A)
 - **Molmo 3: Bringing 3D understanding and grounding to an open vision-language model** (N/A)
-- **Evaluating agents entirely on the Hub** (N/A)
 
 ## Connessioni con Pokefinance
 
