@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-10
 
+### [Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines](https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/)
+*Thu, 10 De*
+
+At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...
+
+---
+
+## Aggiornamento 2026-12-10
+
 ### [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/)
 *Tue, 08 De*
 
