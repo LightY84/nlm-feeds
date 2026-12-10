@@ -1,6 +1,30 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-10
+
+### [Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers](https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/)
+*Tue, 08 De*
+
+Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.
+Kueue decides when those workloads can start,
+and an autoscaler such as Karpenter adds the nodes they need.
+Until now, Kueue could...
+
+---
+### [Ito.ai is Joining Docker](https://www.docker.com/blog/ito-ai-is-joining-docker/)
+*Wed, 09 De*
+
+Among the many reasons I was personally so excited to join Docker was it was clear to me that the company is determined to find and hire the best. Everywhere you look at Docker, you find innovative, fast-moving teams who know the developer space like the backs of their hands. They know what keeps...
+
+---
+### [CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule](https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/)
+*Wed, 09 De*
+
+Flagship event returns 15–18 March in Barcelona with over a dozen tracks on autonomous agent operations, AI inference economics, sovereign cloud infrastructure, and security resilience Key Highlights KubeCon + CloudNativeCon Europe 2027 takes place 15–18 March...
+
+---
+
 ## Aggiornamento 2026-12-08
 
 ### [How to Use Docker Sandboxes with Aider](https://www.docker.com/blog/docker-sandboxes-aider/)
