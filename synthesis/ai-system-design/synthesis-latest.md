@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #241
-**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 242
+# AI & System Design — Sintesi Socratica #242
+**Data:** 2026-12-10 | **Ciclo:** 242 | **Articoli analizzati:** 245
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)** (N/A)
+- **Agents That Wake Up: How CUGA Listens, Acts and Reports Back** (N/A)
+- **Can Your Agent's Memory Find the Answer? Introducing recall-eval** (N/A)
 - **SPECTER3: Embeddings for scientific search and patent retrieval** (N/A)
 - **How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference** (N/A)
 - **BAIR at CoRL 2026** (N/A)
 - **Fantastic ML Discoveries and Where to Find Them** (N/A)
 - **BAIR at NeurIPS 2026** (N/A)
-- **Delete the Paper, Beat the Authors: Introducing FrontierCS 2** (N/A)
-- **Ash: a leading Physical AI model built for the edge** (N/A)
-- **Molmo 3: Bringing 3D understanding and grounding to an open vision-language model** (N/A)
 
 ## Connessioni con Pokefinance
 

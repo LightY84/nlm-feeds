@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #241
-**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 519
+# Tecnologie Abilitanti IT — Sintesi Socratica #242
+**Data:** 2026-12-10 | **Ciclo:** 242 | **Articoli analizzati:** 523
 
 ## Stato attuale della conoscenza
 
@@ -19,17 +19,15 @@
 
 ## Articoli recenti dai feed
 
+- **Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines** (N/A)
+- **Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers** (N/A)
+- **Ito.ai is Joining Docker** (N/A)
+- **CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule** (N/A)
 - **How to Use Docker Sandboxes with Aider** (N/A)
 - **Is your language runtime part of the app or part of the platform?** (N/A)
 - **How to use Docker Sandboxes with Zed and Claude Code** (N/A)
 - **GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026** (2026-12-03)
   > GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe cri
-- **CRI-O ended support for container-level restore** (N/A)
-- **Docker and the move to post-quantum cryptography** (N/A)
-- **GitLab named a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing** (2026-12-04)
-  > For the first time, Gartner has named GitLab a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. GitLab was evaluated for 
-- **How to deploy AI Gateway for Duo Agent Platform with Amazon Bedrock** (2026-12-04)
-  > Organizations choose to self-host GitLab Duo capabilities to give teams an AI adoption path without needing to send model requests or inference to inf
 
 ## Connessioni con Pokefinance
 

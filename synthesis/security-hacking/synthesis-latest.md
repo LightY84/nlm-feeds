@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #241
-**Data:** 2026-12-09 | **Ciclo:** 241 | **Articoli analizzati:** 1431
+# Security & Hacking — Sintesi Socratica #242
+**Data:** 2026-12-10 | **Ciclo:** 242 | **Articoli analizzati:** 1437
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE** (N/A)
+- **What Social Engineering Attacks in 2026 Taught Us About Identity Security** (N/A)
+- **Emperador ransomware uses new SystemKiller tool to disable security** (N/A)
+- **HashiCorp confirms Terraform cloud breach, suspends services** (N/A)
+- **Bare metal host Latitude.sh breach led to customer server hacks** (N/A)
+- **ClickFix attacks install OpenCode AI agent to steal victim’s data** (N/A)
 - **AI-assisted hackers stole auth secrets in Apereo CAS attacks** (N/A)
 - **AGCO cyberattack disrupts manufacturing, delays customer orders** (N/A)
-- **Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days** (N/A)
-- **ExtendThemes supply chain attack creates rogue WordPress admins** (N/A)
-- **Microsoft releases Windows 10 KB5134642 extended security update** (N/A)
-- **Texas Workforce Commission down for days amid account hijack reports** (N/A)
-- **AARP takes systems offline over AI-related security concerns** (N/A)
-- **HashiCorp GitHub breach exposes keys used to publish software** (N/A)
 
 ## Connessioni con Pokefinance
 
