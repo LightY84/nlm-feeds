@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-11
+
+### [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
+*Thu, 10 De*
+
+An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]
+
+---
+### [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/)
+*Thu, 10 De*
+
+Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
+
+---
+### [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
+*Thu, 10 De*
+
+A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]
+
+---
+
 ## Aggiornamento 2026-12-10
 
 ### [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/)

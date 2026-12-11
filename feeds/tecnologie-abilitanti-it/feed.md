@@ -1,6 +1,15 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-11
+
+### [More than fake nodes: Who uses KWOK and how](https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/)
+*Thu, 10 De*
+
+It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...
+
+---
+
 ## Aggiornamento 2026-12-10
 
 ### [Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines](https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/)
