@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #242
-**Data:** 2026-12-10 | **Ciclo:** 242 | **Articoli analizzati:** 523
+# Tecnologie Abilitanti IT — Sintesi Socratica #243
+**Data:** 2026-12-11 | **Ciclo:** 243 | **Articoli analizzati:** 524
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,7 @@
 
 ## Articoli recenti dai feed
 
+- **More than fake nodes: Who uses KWOK and how** (N/A)
 - **Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines** (N/A)
 - **Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers** (N/A)
 - **Ito.ai is Joining Docker** (N/A)
@@ -26,8 +27,6 @@
 - **How to Use Docker Sandboxes with Aider** (N/A)
 - **Is your language runtime part of the app or part of the platform?** (N/A)
 - **How to use Docker Sandboxes with Zed and Claude Code** (N/A)
-- **GitLab named a Leader in The Forrester Wave: DevOps Platforms, Q4 2026** (2026-12-03)
-  > GitLab has been named a Leader in The Forrester Wave™: DevOps Platforms, Q4 2026, receiving the highest possible scores in the criteria we believe cri
 
 ## Connessioni con Pokefinance
 

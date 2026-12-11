@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #242
-**Data:** 2026-12-10 | **Ciclo:** 242 | **Articoli analizzati:** 1437
+# Security & Hacking — Sintesi Socratica #243
+**Data:** 2026-12-11 | **Ciclo:** 243 | **Articoli analizzati:** 1443
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Microsoft releases emergency patch for new IIS zero-day exploited in attacks** (N/A)
+- **ShinyHunters FBI breach exposed sensitive data of at least 100,000 people** (N/A)
+- **Threat hunting with Wazuh: Finding threats that evade detection** (N/A)
+- **Exposed ransomware server reveals 238 compromised FortiGate firewalls** (N/A)
+- **New Palo Alto Networks PAN-OS flaw actively targeted in attacks** (N/A)
+- **New TurnTag ICS malware changed settings in attacks on water utilities** (N/A)
 - **Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE** (N/A)
 - **What Social Engineering Attacks in 2026 Taught Us About Identity Security** (N/A)
-- **Emperador ransomware uses new SystemKiller tool to disable security** (N/A)
-- **HashiCorp confirms Terraform cloud breach, suspends services** (N/A)
-- **Bare metal host Latitude.sh breach led to customer server hacks** (N/A)
-- **ClickFix attacks install OpenCode AI agent to steal victim’s data** (N/A)
-- **AI-assisted hackers stole auth secrets in Apereo CAS attacks** (N/A)
-- **AGCO cyberattack disrupts manufacturing, delays customer orders** (N/A)
 
 ## Connessioni con Pokefinance
 
