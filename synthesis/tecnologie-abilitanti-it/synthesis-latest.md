@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #243
-**Data:** 2026-12-11 | **Ciclo:** 243 | **Articoli analizzati:** 524
+# Tecnologie Abilitanti IT — Sintesi Socratica #244
+**Data:** 2026-12-12 | **Ciclo:** 244 | **Articoli analizzati:** 524
 
 ## Stato attuale della conoscenza
 
