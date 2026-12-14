@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-14
 
+### [Preventing Privilege Escalation in AI-Powered API Workflows](https://securityboulevard.com/2026/12/preventing-privilege-escalation-in-ai-powered-api-workflows/)
+*Sun, 13 De*
+
+Privilege escal...
+
+---
+### [Who Decides What AI Is Allowed to Do? CISOs to Watch on AI Governance](https://securityboulevard.com/2026/12/who-decides-what-ai-is-allowed-to-do-cisos-to-watch-on-ai-governance/)
+*Sun, 13 De*
+
+As AI tools move into everyday work, security le...
+
+---
+### [Making Engineering a Security Partner: Security Leaders Across Software, Hardware and Operational Technology](https://securityboulevard.com/2026/12/making-engineering-a-security-partner-security-leaders-across-software-hardware-and-operational-technology/)
+*Sun, 13 De*
+
+Security teams protect systems that...
+
+---
+
+## Aggiornamento 2026-12-14
+
 ### [AI Agents and the Security Nightmare Nobody’s Solving: Inside the Ebook](https://securityboulevard.com/2026/12/ai-agents-and-the-security-nightmare-nobodys-solving-inside-the-ebook/)
 *Sun, 13 De*
 
