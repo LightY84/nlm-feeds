@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #245
-**Data:** 2026-12-13 | **Ciclo:** 245 | **Articoli analizzati:** 1455
+# Security & Hacking — Sintesi Socratica #246
+**Data:** 2026-12-14 | **Ciclo:** 246 | **Articoli analizzati:** 1461
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Preventing Privilege Escalation in AI-Powered API Workflows** (N/A)
+- **Who Decides What AI Is Allowed to Do? CISOs to Watch on AI Governance** (N/A)
+- **Making Engineering a Security Partner: Security Leaders Across Software, Hardware and Operational Technology** (N/A)
+- **AI Agents and the Security Nightmare Nobody’s Solving: Inside the Ebook** (N/A)
+- **How to Secure Machine-to-Machine API Authentication** (N/A)
+- **Daily OT Security News: December 13, 2026** (N/A)
 - **F5 warns of BIG-IP APM, AI security zero-days exploited in attacks** (N/A)
 - **Microsoft confirms Windows Hello issues after December updates** (N/A)
-- **Hackers reportedly breach US Cyber Command, target Pentagon** (N/A)
-- **EVE Online data breach exposes players' real-world identities** (N/A)
-- **AI-powered cyberattacks can be disrupted by Tetris, Breakout** (N/A)
-- **Mobile Apps Are on the Front Line of Financial Cybercrime** (N/A)
-- **FL Studio tells users 'please update' to fix code execution flaw** (N/A)
-- **Telecom is a Production System: Closing the Enterprise Security Blind Spot** (N/A)
 
 ## Connessioni con Pokefinance
 
