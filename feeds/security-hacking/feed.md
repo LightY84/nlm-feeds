@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-14
+
+### [AI Agents and the Security Nightmare Nobody’s Solving: Inside the Ebook](https://securityboulevard.com/2026/12/ai-agents-and-the-security-nightmare-nobodys-solving-inside-the-ebook/)
+*Sun, 13 De*
+
+...
+
+---
+### [How to Secure Machine-to-Machine API Authentication](https://securityboulevard.com/2026/12/how-to-secure-machine-to-machine-api-authentication/)
+*Sun, 13 De*
+
+The strongest machine-to...
+
+---
+### [Daily OT Security News: December 13, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-13-2026/)
+*Sun, 13 De*
+
+Daily OT Security News: December 13, 2026 December 13, 2026 daily edition, prepa...
+
+---
+
 ## Aggiornamento 2026-12-13
 
 ### [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/)
