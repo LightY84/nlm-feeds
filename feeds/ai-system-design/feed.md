@@ -1,6 +1,27 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-15
+
+### [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
+*Mon, 14 De*
+
+
+
+---
+### [BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)
+*Mon, 14 De*
+
+The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18...
+
+---
+### [Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization](https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/)
+*Mon, 14 De*
+
+Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neu...
+
+---
+
 ## Aggiornamento 2026-12-11
 
 ### [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
