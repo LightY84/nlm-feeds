@@ -3,6 +3,16 @@
 
 ## Aggiornamento 2026-12-15
 
+### [Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)
+*Sun, 13 De*
+
+Epoch 0
+<img...
+
+---
+
+## Aggiornamento 2026-12-15
+
 ### [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
 *Mon, 14 De*
 
