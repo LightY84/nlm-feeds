@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-16
 
+### [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+*Wed, 16 De*
+
+
+
+---
+
+## Aggiornamento 2026-12-16
+
 ### [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
 *Wed, 16 De*
 
