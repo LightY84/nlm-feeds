@@ -1471,7 +1471,10 @@
     "6698d497da89",
     "1dabd040ae3d",
     "f0a85fc24bf5",
-    "4e494ec550e0"
+    "4e494ec550e0",
+    "96f9faac73d6",
+    "5b38e5ff9f86",
+    "390190e31196"
   ],
   "programming-architecture": [
     "3f9e47644df7",
@@ -2065,7 +2068,9 @@
     "fbd5d06c4803",
     "cda10960ca50",
     "73ccc3e01dc9",
-    "8fd6f0d0437c"
+    "8fd6f0d0437c",
+    "3255e1e4ba1b",
+    "a85ad71e43a4"
   ],
   "ai-system-design": [
     "aeed5283fa22",
@@ -2322,6 +2327,7 @@
     "ef464003f511",
     "d027c1ff9cab",
     "243cbc46da2c",
-    "dc1210b83ca6"
+    "dc1210b83ca6",
+    "2b3a80b64ce1"
   ]
 }

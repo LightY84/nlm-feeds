@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-16
 
+### [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
+*Wed, 16 De*
+
+
+
+---
+
+## Aggiornamento 2026-12-16
+
 ### [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
 *Tue, 15 De*
 

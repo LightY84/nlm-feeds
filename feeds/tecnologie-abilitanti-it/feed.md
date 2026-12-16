@@ -3,6 +3,24 @@
 
 ## Aggiornamento 2026-12-16
 
+### [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/)
+*Wed, 16 De*
+
+Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi
+Choubey
+Similar to previous releases, the release of Kubernetes v1.38 introduces new
+Stable, Beta, and Alpha features. The cons...
+
+---
+### [The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem](https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/)
+*Wed, 16 De*
+
+KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...
+
+---
+
+## Aggiornamento 2026-12-16
+
 ### [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/)
 *Tue, 15 De*
 
