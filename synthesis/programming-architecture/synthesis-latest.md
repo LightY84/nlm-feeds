@@ -1,5 +1,5 @@
-# Programming & Architecture — Sintesi Socratica #247
-**Data:** 2026-12-15 | **Ciclo:** 247 | **Articoli analizzati:** 60
+# Programming & Architecture — Sintesi Socratica #248
+**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 61
 
 ## Stato attuale della conoscenza
 
@@ -21,6 +21,8 @@
 
 ## Articoli recenti dai feed
 
+- **Fragments: December 15** (2026-12-15)
+  > Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to atten
 - **Fragments: December  5** (2026-12-05)
   > I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese 
 - **How Anthropic builds software in 2026 with Katelyn Lesse** (N/A)
@@ -33,8 +35,6 @@
   > When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such 
 - **Fragments: November 10** (2026-11-10)
   > It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that ou
-- **Why are good developers so wary of agentic development?** (2026-10-29)
-  > TL;DRGood developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by 
 
 ## Connessioni con Pokefinance
 

@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #247
-**Data:** 2026-12-15 | **Ciclo:** 247 | **Articoli analizzati:** 526
+# Tecnologie Abilitanti IT — Sintesi Socratica #248
+**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 529
 
 ## Stato attuale della conoscenza
 
@@ -19,15 +19,15 @@
 
 ## Articoli recenti dai feed
 
+- **Joint Statement on sorona.xyz and Vulnerability Disclosures** (N/A)
+- **What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live** (N/A)
+- **The platform must account for what its agents do** (N/A)
 - **Who decides whether AI-generated code is safe to ship?** (2026-12-14)
   > As agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tool
 - **What carries over from NGINX to Gateway API, and what comes next** (N/A)
 - **More than fake nodes: Who uses KWOK and how** (N/A)
 - **Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines** (N/A)
 - **Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers** (N/A)
-- **Ito.ai is Joining Docker** (N/A)
-- **CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule** (N/A)
-- **How to Use Docker Sandboxes with Aider** (N/A)
 
 ## Connessioni con Pokefinance
 

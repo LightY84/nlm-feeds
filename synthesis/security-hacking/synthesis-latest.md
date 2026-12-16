@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #247
-**Data:** 2026-12-15 | **Ciclo:** 247 | **Articoli analizzati:** 1467
+# Security & Hacking — Sintesi Socratica #248
+**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 1473
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks** (N/A)
+- **Trend Micro discloses data breach after NemesIIS attacks** (N/A)
+- **Cloud security: Credentials can be rotated, but trust can't** (N/A)
+- **Hackers breach Redsys payment gateway, 500,000 credit cards exposed** (N/A)
+- **AI-powered attack hijacked DEUTZ SerDia updates to push infostealer** (N/A)
+- **Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks** (N/A)
 - **Microsoft warns of freezes, performance issues on PCs without TPM** (N/A)
 - **Hackers automate NemesIIS exploitation with self-spreading malware** (N/A)
-- **Barnes & Noble discloses data breach exposing customer info** (N/A)
-- **Hackers poison Popup Maker plugin feed to backdoor WordPress websites** (N/A)
-- **Official Windows Mailbird installer compromised to push malware** (N/A)
-- **Critical Python fastcore flaw unpatched 5 months after disclosure** (N/A)
-- **Preventing Privilege Escalation in AI-Powered API Workflows** (N/A)
-- **Who Decides What AI Is Allowed to Do? CISOs to Watch on AI Governance** (N/A)
 
 ## Connessioni con Pokefinance
 
