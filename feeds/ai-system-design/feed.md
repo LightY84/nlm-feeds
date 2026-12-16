@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-16
 
+### [Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)
+*Tue, 15 De*
+
+
+
+---
+
+## Aggiornamento 2026-12-16
+
 ### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
 *Tue, 15 De*
 
