@@ -1,6 +1,16 @@
 # Programming & Architecture — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-16
+
+### [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)
+*2026-12-15*
+
+Last week, we held another Thoughtworks Future of Software Development Retreat 
+event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough India...
+
+---
+
 ## Aggiornamento 2026-12-05
 
 ### [Fragments: December  5](https://martinfowler.com/fragments/2026-12-05.html)

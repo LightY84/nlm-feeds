@@ -1465,7 +1465,10 @@
     "a2d0e0f5b72c",
     "4213b308a6b9",
     "13c31158e271",
-    "38184a70ac6e"
+    "38184a70ac6e",
+    "8d869379bbf0",
+    "f28e2d82cf49",
+    "6698d497da89"
   ],
   "programming-architecture": [
     "3f9e47644df7",
@@ -1527,7 +1530,8 @@
     "a90a597f379f",
     "be6b7cf43dbb",
     "ca5929e1acd5",
-    "d9b28b7bbebd"
+    "d9b28b7bbebd",
+    "24bba287335d"
   ],
   "tecnologie-abilitanti-it": [
     "1b8770de9749",
@@ -2055,7 +2059,10 @@
     "55e539c7579b",
     "07e320ddcd35",
     "9da3c610e550",
-    "fbd5d06c4803"
+    "fbd5d06c4803",
+    "cda10960ca50",
+    "73ccc3e01dc9",
+    "8fd6f0d0437c"
   ],
   "ai-system-design": [
     "aeed5283fa22",
@@ -2308,6 +2315,9 @@
     "ca8574c144c4",
     "b76bc7e87d1e",
     "16086a4055c3",
-    "82841fa63e46"
+    "82841fa63e46",
+    "ef464003f511",
+    "d027c1ff9cab",
+    "243cbc46da2c"
   ]
 }

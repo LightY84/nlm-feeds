@@ -1,6 +1,27 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-16
+
+### [Joint Statement on sorona.xyz and Vulnerability Disclosures](https://kubernetes.io/blog/2026/12/15/sorona-statement/)
+*Tue, 15 De*
+
+What HappenedOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulne...
+
+---
+### [What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live](https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/)
+*Tue, 15 De*
+
+What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...
+
+---
+### [The platform must account for what its agents do](https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/)
+*Tue, 15 De*
+
+Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...
+
+---
+
 ## Aggiornamento 2026-12-15
 
 ### [Who decides whether AI-generated code is safe to ship?](https://about.gitlab.com/blog/ai-generated-code-safe-to-ship/)
