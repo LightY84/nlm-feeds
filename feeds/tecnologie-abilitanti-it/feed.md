@@ -1,6 +1,15 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-17
+
+### [Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer](https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/)
+*Thu, 17 De*
+
+Key takeaways Spring Boot&#8217;s spring-boot-starter-opentelemetry and the OpenTelemetry community&#8217;s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations i...
+
+---
+
 ## Aggiornamento 2026-12-16
 
 ### [Kubernetes v1.38: The Lotus of the Heart](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/)
