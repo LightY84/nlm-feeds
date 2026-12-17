@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #249
-**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 1479
+# Security & Hacking — Sintesi Socratica #250
+**Data:** 2026-12-17 | **Ciclo:** 250 | **Articoli analizzati:** 1485
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Germany sends Android device alerts to Keenadu malware victims** (N/A)
+- **PHP fixes two critical RCE flaws in Apache mod_php** (N/A)
+- **Microsoft: Users may need to reinstall Windows to fix update failures** (N/A)
+- **NemesIIS exploitation: From reconnaissance to ransomware** (N/A)
+- **Hackers now exploit max-severity SAP NetWeaver flaw in attacks** (N/A)
+- **TikTok fined $2 bilion in Europe over addictive design** (N/A)
 - **Resy dining reservation service taken offline after security incident** (N/A)
 - **Hackers exploit critical FortiWeb flaw to create rogue admin accounts** (N/A)
-- **CISA warns of critical VMware vCenter Server flaw exploited in attacks** (N/A)
-- **Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks** (N/A)
-- **24-year-old Oracle24Shell database flaw lets remote hackers run commands** (N/A)
-- **RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives** (N/A)
-- **Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks** (N/A)
-- **Trend Micro discloses data breach after NemesIIS attacks** (N/A)
 
 ## Connessioni con Pokefinance
 

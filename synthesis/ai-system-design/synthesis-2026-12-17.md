@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #249
-**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 257
+# AI & System Design — Sintesi Socratica #250
+**Data:** 2026-12-17 | **Ciclo:** 250 | **Articoli analizzati:** 258
 
 ## Stato attuale della conoscenza
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti dai feed
 
+- **Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness** (N/A)
 - **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** (N/A)
 - **Advancing frontier cyber defense with Gemini Titanium** (N/A)
 - **Gemini Decision 2: A frontier decision model** (N/A)
@@ -25,7 +26,6 @@
 - **Building Robust and Domain-Adapted Tabular Foundation Models** (N/A)
 - **How Gemini 4 is helping scientists accelerate their research** (N/A)
 - **Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators** (N/A)
-- **Programmatic Inference: Compiling Requests into Self-Verifying Programs** (N/A)
 
 ## Connessioni con Pokefinance
 

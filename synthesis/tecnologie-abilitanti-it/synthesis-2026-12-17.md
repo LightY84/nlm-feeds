@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #249
-**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 531
+# Tecnologie Abilitanti IT — Sintesi Socratica #250
+**Data:** 2026-12-17 | **Ciclo:** 250 | **Articoli analizzati:** 533
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,8 @@
 
 ## Articoli recenti dai feed
 
+- **Docker Sandboxes Now Come with Built-in Inference** (N/A)
+- **Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer** (N/A)
 - **Kubernetes v1.38: The Lotus of the Heart** (N/A)
 - **The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem** (N/A)
 - **Joint Statement on sorona.xyz and Vulnerability Disclosures** (N/A)
@@ -26,8 +28,6 @@
 - **The platform must account for what its agents do** (N/A)
 - **Who decides whether AI-generated code is safe to ship?** (2026-12-14)
   > As agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tool
-- **What carries over from NGINX to Gateway API, and what comes next** (N/A)
-- **More than fake nodes: Who uses KWOK and how** (N/A)
 
 ## Connessioni con Pokefinance
 
