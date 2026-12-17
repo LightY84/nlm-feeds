@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-17
 
+### [Docker Sandboxes Now Come with Built-in Inference](https://www.docker.com/blog/docker-sandboxes-built-in-inference/)
+*Thu, 17 De*
+
+Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.
+
+---
+
+## Aggiornamento 2026-12-17
+
 ### [Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer](https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/)
 *Thu, 17 De*
 
