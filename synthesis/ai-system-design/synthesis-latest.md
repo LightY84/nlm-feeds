@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #248
-**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 255
+# AI & System Design — Sintesi Socratica #249
+**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 257
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** (N/A)
+- **Advancing frontier cyber defense with Gemini Titanium** (N/A)
 - **Gemini Decision 2: A frontier decision model** (N/A)
 - **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** (N/A)
 - **Building Robust and Domain-Adapted Tabular Foundation Models** (N/A)
 - **How Gemini 4 is helping scientists accelerate their research** (N/A)
 - **Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators** (N/A)
 - **Programmatic Inference: Compiling Requests into Self-Verifying Programs** (N/A)
-- **BAIR at CDC 2026** (N/A)
-- **Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization** (N/A)
 
 ## Connessioni con Pokefinance
 

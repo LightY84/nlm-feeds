@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #248
-**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 529
+# Tecnologie Abilitanti IT — Sintesi Socratica #249
+**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 531
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,8 @@
 
 ## Articoli recenti dai feed
 
+- **Kubernetes v1.38: The Lotus of the Heart** (N/A)
+- **The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem** (N/A)
 - **Joint Statement on sorona.xyz and Vulnerability Disclosures** (N/A)
 - **What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live** (N/A)
 - **The platform must account for what its agents do** (N/A)
@@ -26,8 +28,6 @@
   > As agents write more of your code, the bottleneck moves from writing changes to trusting them in production. An AI security review by your coding tool
 - **What carries over from NGINX to Gateway API, and what comes next** (N/A)
 - **More than fake nodes: Who uses KWOK and how** (N/A)
-- **Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines** (N/A)
-- **Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers** (N/A)
 
 ## Connessioni con Pokefinance
 

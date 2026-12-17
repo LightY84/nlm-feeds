@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #248
-**Data:** 2026-12-16 | **Ciclo:** 248 | **Articoli analizzati:** 1473
+# Security & Hacking — Sintesi Socratica #249
+**Data:** 2026-12-17 | **Ciclo:** 249 | **Articoli analizzati:** 1479
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Resy dining reservation service taken offline after security incident** (N/A)
+- **Hackers exploit critical FortiWeb flaw to create rogue admin accounts** (N/A)
+- **CISA warns of critical VMware vCenter Server flaw exploited in attacks** (N/A)
+- **Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks** (N/A)
+- **24-year-old Oracle24Shell database flaw lets remote hackers run commands** (N/A)
+- **RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives** (N/A)
 - **Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks** (N/A)
 - **Trend Micro discloses data breach after NemesIIS attacks** (N/A)
-- **Cloud security: Credentials can be rotated, but trust can't** (N/A)
-- **Hackers breach Redsys payment gateway, 500,000 credit cards exposed** (N/A)
-- **AI-powered attack hijacked DEUTZ SerDia updates to push infostealer** (N/A)
-- **Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks** (N/A)
-- **Microsoft warns of freezes, performance issues on PCs without TPM** (N/A)
-- **Hackers automate NemesIIS exploitation with self-spreading malware** (N/A)
 
 ## Connessioni con Pokefinance
 
