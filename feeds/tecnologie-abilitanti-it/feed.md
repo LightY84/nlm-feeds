@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-18
 
+### [What we shipped on Docker Hub in 2026](https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/)
+*Fri, 18 De*
+
+Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running production environments from their own registries. In 2026, coding agents got really good at building sof...
+
+---
+### [The NSPM-19 clock is running on your agency's code](https://about.gitlab.com/blog/nspm-19-clock-running-agency-code/)
+*2026-12-18*
+
+On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to name an Action Offi...
+
+---
+### [GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage](https://about.gitlab.com/blog/gitlab-secret-scanning/)
+*2026-12-17*
+
+More agentic development means more potential to leak secrets, which might be overlooked during manual review. In a recent study of 4,022 agent-generated pull requests, reviewers and bots missed four out of five hard-coded credentials.<...
+
+---
+
+## Aggiornamento 2026-12-18
+
 ### [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/)
 *Thu, 17 De*
 

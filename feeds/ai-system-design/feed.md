@@ -3,6 +3,15 @@
 
 ## Aggiornamento 2026-12-18
 
+### [Introducing Gemini Helium](https://deepmind.google/blog/introducing-gemini-helium/)
+*Tue, 08 De*
+
+
+
+---
+
+## Aggiornamento 2026-12-18
+
 ### [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 *Fri, 18 De*
 
