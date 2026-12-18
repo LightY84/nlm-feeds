@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #250
-**Data:** 2026-12-17 | **Ciclo:** 250 | **Articoli analizzati:** 258
+# AI & System Design — Sintesi Socratica #251
+**Data:** 2026-12-18 | **Ciclo:** 251 | **Articoli analizzati:** 261
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **Introducing Gemini Helium** (N/A)
+- **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** (N/A)
+- **Adding segmentation and text-free pointing to vLLM for Molmo 3** (N/A)
 - **Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness** (N/A)
 - **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** (N/A)
 - **Advancing frontier cyber defense with Gemini Titanium** (N/A)
 - **Gemini Decision 2: A frontier decision model** (N/A)
 - **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** (N/A)
-- **Building Robust and Domain-Adapted Tabular Foundation Models** (N/A)
-- **How Gemini 4 is helping scientists accelerate their research** (N/A)
-- **Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators** (N/A)
 
 ## Connessioni con Pokefinance
 

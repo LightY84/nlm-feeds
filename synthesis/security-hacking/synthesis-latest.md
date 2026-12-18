@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #250
-**Data:** 2026-12-17 | **Ciclo:** 250 | **Articoli analizzati:** 1485
+# Security & Hacking — Sintesi Socratica #251
+**Data:** 2026-12-18 | **Ciclo:** 251 | **Articoli analizzati:** 1491
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **SonicWall warns of critical SMA1000 flaw targeted in attacks** (N/A)
+- **1Password links November security breach to fake job interview** (N/A)
+- **Booking.com warns of third-party breach exposing ID verification data** (N/A)
+- **Chatbots Are Your Frontline and Your Biggest Risk** (N/A)
+- **New Barracuda ESG vulnerability exploited in zero-day attacks** (N/A)
+- **Deloitte data breach exposed info of nearly 390,000 employees** (N/A)
 - **Germany sends Android device alerts to Keenadu malware victims** (N/A)
 - **PHP fixes two critical RCE flaws in Apache mod_php** (N/A)
-- **Microsoft: Users may need to reinstall Windows to fix update failures** (N/A)
-- **NemesIIS exploitation: From reconnaissance to ransomware** (N/A)
-- **Hackers now exploit max-severity SAP NetWeaver flaw in attacks** (N/A)
-- **TikTok fined $2 bilion in Europe over addictive design** (N/A)
-- **Resy dining reservation service taken offline after security incident** (N/A)
-- **Hackers exploit critical FortiWeb flaw to create rogue admin accounts** (N/A)
 
 ## Connessioni con Pokefinance
 
