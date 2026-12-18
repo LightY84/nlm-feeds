@@ -1,6 +1,31 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-18
+
+### [Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta](https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/)
+*Thu, 17 De*
+
+AI/ML training, batch processing and other distributed workloads need the scheduler
+to treat a group of Pods as one unit:
+place all of it or none of it, keep it close together on the network,
+and preempt it as a whole rather than Pod by Pod.
+Since Kubernetes v1.35, the Workload-Aware Schedulin...
+
+---
+### [How to Use Docker Sandboxes with Cline](https://www.docker.com/blog/docker-sandboxes-cline/)
+*Thu, 17 De*
+
+Run Cline in a sandbox with auto-approve on. Docker Sandboxes keeps its edits in a private Git clone so you can review each commit before it reaches your files.
+
+---
+### [What our EAB heard about scaling agents without losing trust](https://about.gitlab.com/blog/executive-advisory-board-scaling-agents-trust/)
+*2026-12-18*
+
+Your teams and their agents are producing more code than ever, and every change still has to be cloned, built, tested, and merged on the platform underneath. That load keeps climbing. Over the past year, GitLab.com customers created 40% more CI/CD pipelines and pushed 50% more code, and agents...
+
+---
+
 ## Aggiornamento 2026-12-17
 
 ### [Docker Sandboxes Now Come with Built-in Inference](https://www.docker.com/blog/docker-sandboxes-built-in-inference/)
