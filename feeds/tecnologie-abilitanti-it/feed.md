@@ -3,6 +3,21 @@
 
 ## Aggiornamento 2026-12-19
 
+### [Go beyond the diff to catch breaking changes before they merge](https://about.gitlab.com/blog/code-review-lite-and-standard/)
+*2026-12-17*
+
+As teams write more code with AI agents, more merge requests reach review every day, and AI code review gives each one a first pass. Most AI code reviews focus on the diff. That catches problems in the lines that changed, but not always in the code that depends on them. When a change breaks a ...
+
+---
+### [Find and remove risky agent skills with Skill Analyzer](https://about.gitlab.com/blog/agent-skill-scanning/)
+*2026-12-17*
+
+In agentic development, you decide what your coding agents can access, and agent skill files (SKILL.md) tell them what to do with it. If a skill has malicious instructions such as prompt injection, credential exfiltration, or unsafe commands, your agents follow them. That puts any code, secret...
+
+---
+
+## Aggiornamento 2026-12-19
+
 ### [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/)
 *Fri, 18 De*
 
