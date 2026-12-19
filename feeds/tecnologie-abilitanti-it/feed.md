@@ -1,6 +1,29 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-19
+
+### [Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files](https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/)
+*Fri, 18 De*
+
+With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI
+and projected volumes were promoted to beta.
+This feature is enabled by default via the AtomicWriteVolumeUserFields</co...
+
+---
+### [Amazon Ergo is now on GitLab Duo Agent Platform](https://about.gitlab.com/blog/amazon-ergo-on-duo-agent-platform/)
+*2026-12-18*
+
+Amazon Ergo is now available as a GitLab-managed model on GitLab Duo Agent Platform. Ergo is a frontier open weight model, built for software engineering and agentic workflows.Open weight models have become an effective way to control the cost of agentic work while maintaining frontier ...
+
+---
+### [Cap daily AI spend so no one day or person maxes out your budget](https://about.gitlab.com/blog/gitlab-credits-cost-controls/)
+*2026-12-17*
+
+You pay for AI agents as they work, but agentic work is uneven. One developer refactoring a large codebase with an agent can spend more in an afternoon than a teammate does in a week. With a shared monthly budget, one person can burn through credits and leave the team without agents for the re...
+
+---
+
 ## Aggiornamento 2026-12-18
 
 ### [What we shipped on Docker Hub in 2026](https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/)
