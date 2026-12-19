@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #251
-**Data:** 2026-12-18 | **Ciclo:** 251 | **Articoli analizzati:** 1491
+# Security & Hacking — Sintesi Socratica #252
+**Data:** 2026-12-19 | **Ciclo:** 252 | **Articoli analizzati:** 1497
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware** (N/A)
+- **Konami breach impacts up to 2.24 million accounts dating back to 2003** (N/A)
+- **Side-channel attack could leak 1Password vault data to any site** (N/A)
+- **Quest Diagnostics breach exposes health data of 2.45 million patients** (N/A)
+- **FreshBooks takes accounting platform offline after security threat** (N/A)
+- **Polish energy giants hit by cyberattacks disrupting gas station sales** (N/A)
 - **SonicWall warns of critical SMA1000 flaw targeted in attacks** (N/A)
 - **1Password links November security breach to fake job interview** (N/A)
-- **Booking.com warns of third-party breach exposing ID verification data** (N/A)
-- **Chatbots Are Your Frontline and Your Biggest Risk** (N/A)
-- **New Barracuda ESG vulnerability exploited in zero-day attacks** (N/A)
-- **Deloitte data breach exposed info of nearly 390,000 employees** (N/A)
-- **Germany sends Android device alerts to Keenadu malware victims** (N/A)
-- **PHP fixes two critical RCE flaws in Apache mod_php** (N/A)
 
 ## Connessioni con Pokefinance
 

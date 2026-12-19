@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #251
-**Data:** 2026-12-18 | **Ciclo:** 251 | **Articoli analizzati:** 539
+# Tecnologie Abilitanti IT — Sintesi Socratica #252
+**Data:** 2026-12-19 | **Ciclo:** 252 | **Articoli analizzati:** 544
 
 ## Stato attuale della conoscenza
 
@@ -19,17 +19,20 @@
 
 ## Articoli recenti dai feed
 
+- **Go beyond the diff to catch breaking changes before they merge** (2026-12-17)
+  > As teams write more code with AI agents, more merge requests reach review every day, and AI code review gives each one a first pass. Most AI code revi
+- **Find and remove risky agent skills with Skill Analyzer** (2026-12-17)
+  > In agentic development, you decide what your coding agents can access, and agent skill files (SKILL.md) tell them what to do with it. If a skill has m
+- **Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files** (N/A)
+- **Amazon Ergo is now on GitLab Duo Agent Platform** (2026-12-18)
+  > Amazon Ergo is now available as a GitLab-managed model on GitLab Duo Agent Platform. Ergo is a frontier open weight model, built for software engineer
+- **Cap daily AI spend so no one day or person maxes out your budget** (2026-12-17)
+  > You pay for AI agents as they work, but agentic work is uneven. One developer refactoring a large codebase with an agent can spend more in an afternoo
 - **What we shipped on Docker Hub in 2026** (N/A)
 - **The NSPM-19 clock is running on your agency's code** (2026-12-18)
   > On December 11, 2026, the White House signed National Security Presidential Memorandum 19 (NSPM-19). It gives federal civilian agencies 15 days to nam
 - **GitLab Secret Scanning: Redesigned for speed, accuracy, and coverage** (2026-12-17)
   > More agentic development means more potential to leak secrets, which might be overlooked during manual review. In a recent study of 4,022 agent-genera
-- **Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta** (N/A)
-- **How to Use Docker Sandboxes with Cline** (N/A)
-- **What our EAB heard about scaling agents without losing trust** (2026-12-18)
-  > Your teams and their agents are producing more code than ever, and every change still has to be cloned, built, tested, and merged on the platform unde
-- **Docker Sandboxes Now Come with Built-in Inference** (N/A)
-- **Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer** (N/A)
 
 ## Connessioni con Pokefinance
 
