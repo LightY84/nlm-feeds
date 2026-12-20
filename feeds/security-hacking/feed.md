@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-20
+
+### [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
+*Thu, 17 De*
+
+Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
+
+---
+### [Daily OT Security News: December 20, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-20-2026/)
+*Sun, 20 De*
+
+Daily OT Security News: December 20, 2026 December 20, 2026 daily edition, prepa...
+
+---
+### [How do you check whether a PLC or controller is certified to IEC 62443-4-2?](https://securityboulevard.com/2026/12/how-do-you-check-whether-a-plc-or-controller-is-certified-to-iec-62443-4-2/)
+*Sun, 20 De*
+
+To check whether a PLC o...
+
+---
+
 ## Aggiornamento 2026-12-19
 
 ### [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/)
