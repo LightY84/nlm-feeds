@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-20
 
+### [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
+*Sun, 20 De*
+
+A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
+
+---
+### [Missing Hacker’s Escape Takes Him from New Hampshire to Russia](https://securityboulevard.com/2026/12/missing-hackers-escape-takes-him-from-new-hampshire-to-russia/)
+*Sun, 20 De*
+
+Andrew Mahn, ...
+
+---
+### [7 AI governance failures CAIGA is designed to catch before they become audit findings](https://securityboulevard.com/2026/12/7-ai-governance-failures-caiga-is-designed-to-catch-before-they-become-audit-findings/)
+*Sun, 20 De*
+
+The next AI governance problem may not be writing another p...
+
+---
+
+## Aggiornamento 2026-12-20
+
 ### [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
 *Thu, 17 De*
 
