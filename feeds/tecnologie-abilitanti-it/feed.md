@@ -3,6 +3,21 @@
 
 ## Aggiornamento 2026-12-21
 
+### [Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run](https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/)
+*Mon, 21 De*
+
+Docker Sandboxes runs the same microVM on your laptop and in the cloud. Learn which agent tasks belong where, and how to move a sandbox in one command.
+
+---
+### [Fluid-Sinapis: Intelligent cloud native cache management](https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/)
+*Mon, 21 De*
+
+Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications&#8217; data access performance. As Fluid...
+
+---
+
+## Aggiornamento 2026-12-21
+
 ### [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/)
 *Mon, 21 De*
 

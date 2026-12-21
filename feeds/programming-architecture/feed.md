@@ -1,6 +1,17 @@
 # Programming & Architecture — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-21
+
+### [Fragments: December 21](https://martinfowler.com/fragments/2026-12-21.html)
+*2026-12-21*
+
+Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh.
+
+In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go...
+
+---
+
 ## Aggiornamento 2026-12-16
 
 ### [Fragments: December 15](https://martinfowler.com/fragments/2026-12-15.html)
