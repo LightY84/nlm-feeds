@@ -1,6 +1,29 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-21
+
+### [Kubernetes v1.38: kubectl user preferences (kuberc) are now stable](https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/)
+*Mon, 21 De*
+
+Kubernetes has always been rather strict when it comes to backwards compatibility.
+You can read about it in the version skew policy
+or in the <a href="https://kubernetes.io/docs/reference/deprecation-policy/#deprecating-...
+
+---
+### [What's new in Git 2.98.0?](https://about.gitlab.com/blog/whats-new-in-git-2-98-0/)
+*2026-12-21*
+
+The Git project released Git 2.98.0 on December 21, 2026. Let's look at some of the highlights of the release, including contributions from the <a href="https://handbook.gitlab.com/handbook/engineering/infrastructure-...
+
+---
+### [Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes](https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/)
+*Mon, 21 De*
+
+Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...
+
+---
+
 ## Aggiornamento 2026-12-19
 
 ### [Go beyond the diff to catch breaking changes before they merge](https://about.gitlab.com/blog/code-review-lite-and-standard/)

@@ -1,6 +1,15 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-21
+
+### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+*Mon, 21 De*
+
+
+
+---
+
 ## Aggiornamento 2026-12-18
 
 ### [Introducing Gemini Helium](https://deepmind.google/blog/introducing-gemini-helium/)
