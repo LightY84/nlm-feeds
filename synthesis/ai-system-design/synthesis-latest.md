@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #253
-**Data:** 2026-12-20 | **Ciclo:** 253 | **Articoli analizzati:** 261
+# AI & System Design — Sintesi Socratica #254
+**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 262
 
 ## Stato attuale della conoscenza
 
@@ -18,6 +18,7 @@
 
 ## Articoli recenti dai feed
 
+- **From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano** (N/A)
 - **Introducing Gemini Helium** (N/A)
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** (N/A)
 - **Adding segmentation and text-free pointing to vLLM for Molmo 3** (N/A)
@@ -25,7 +26,6 @@
 - **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** (N/A)
 - **Advancing frontier cyber defense with Gemini Titanium** (N/A)
 - **Gemini Decision 2: A frontier decision model** (N/A)
-- **NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs** (N/A)
 
 ## Connessioni con Pokefinance
 

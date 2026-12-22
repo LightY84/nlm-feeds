@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #253
-**Data:** 2026-12-20 | **Ciclo:** 253 | **Articoli analizzati:** 1503
+# Security & Hacking — Sintesi Socratica #254
+**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 1509
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Coinbase discloses vendor data breach exposing KYC verification info** (N/A)
+- **Nestlé data breach exposed information of 1 million accounts** (N/A)
+- **European railway operator Eurostar discloses data breach** (N/A)
+- **AI-Powered ARTEX attacks target US chipmakers, federal agencies** (N/A)
+- **LastPass warns of new phishing attacks targeting master passwords** (N/A)
+- **Coinbase data breach exposes customer KYC verification information** (N/A)
 - **Hacker sentenced for Russian-backed attacks on U.S. energy sector** (N/A)
 - **Missing Hacker’s Escape Takes Him from New Hampshire to Russia** (N/A)
-- **7 AI governance failures CAIGA is designed to catch before they become audit findings** (N/A)
-- **Redis suffers security breach exposing customer database backups** (N/A)
-- **Daily OT Security News: December 20, 2026** (N/A)
-- **How do you check whether a PLC or controller is certified to IEC 62443-4-2?** (N/A)
-- **Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware** (N/A)
-- **Konami breach impacts up to 2.24 million accounts dating back to 2003** (N/A)
 
 ## Connessioni con Pokefinance
 

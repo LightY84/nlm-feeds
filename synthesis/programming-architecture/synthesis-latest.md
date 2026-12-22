@@ -1,5 +1,5 @@
-# Programming & Architecture — Sintesi Socratica #253
-**Data:** 2026-12-20 | **Ciclo:** 253 | **Articoli analizzati:** 61
+# Programming & Architecture — Sintesi Socratica #254
+**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 62
 
 ## Stato attuale della conoscenza
 
@@ -21,6 +21,8 @@
 
 ## Articoli recenti dai feed
 
+- **Fragments: December 21** (2026-12-21)
+  > Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor
 - **Fragments: December 15** (2026-12-15)
   > Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to atten
 - **Fragments: December  5** (2026-12-05)
@@ -33,8 +35,6 @@
 - **Inference engineering for software engineers** (N/A)
 - **Bliki: Generated Glossary** (2026-11-12)
   > When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such 
-- **Fragments: November 10** (2026-11-10)
-  > It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that ou
 
 ## Connessioni con Pokefinance
 
