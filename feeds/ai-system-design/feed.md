@@ -1,6 +1,27 @@
 # AI & System Design — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-22
+
+### [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+*Tue, 22 De*
+
+An early assessment of Google DeepMind’s built-in security oversight agent.
+
+---
+### [Hardening Neural Networks for Space](https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/)
+*Mon, 21 De*
+
+With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile...
+
+---
+### [Learning Continually from Inference Compute](https://bair.berkeley.edu/blog/2026/12/21/population-serving/)
+*Mon, 21 De*
+
+<img alt="Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 pertur...
+
+---
+
 ## Aggiornamento 2026-12-21
 
 ### [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
