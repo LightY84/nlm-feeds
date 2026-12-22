@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #254
-**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 262
+# AI & System Design — Sintesi Socratica #255
+**Data:** 2026-12-22 | **Ciclo:** 255 | **Articoli analizzati:** 265
 
 ## Stato attuale della conoscenza
 
@@ -18,14 +18,14 @@
 
 ## Articoli recenti dai feed
 
+- **Bringing real-time security oversight to AI agents** (N/A)
+- **Hardening Neural Networks for Space** (N/A)
+- **Learning Continually from Inference Compute** (N/A)
 - **From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano** (N/A)
 - **Introducing Gemini Helium** (N/A)
 - **The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level** (N/A)
 - **Adding segmentation and text-free pointing to vLLM for Molmo 3** (N/A)
 - **Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness** (N/A)
-- **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** (N/A)
-- **Advancing frontier cyber defense with Gemini Titanium** (N/A)
-- **Gemini Decision 2: A frontier decision model** (N/A)
 
 ## Connessioni con Pokefinance
 

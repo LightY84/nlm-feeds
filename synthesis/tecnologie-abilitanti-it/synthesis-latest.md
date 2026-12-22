@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #254
-**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 549
+# Tecnologie Abilitanti IT — Sintesi Socratica #255
+**Data:** 2026-12-22 | **Ciclo:** 255 | **Articoli analizzati:** 551
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,8 @@
 
 ## Articoli recenti dai feed
 
+- **KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City** (N/A)
+- **CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3** (N/A)
 - **Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run** (N/A)
 - **Fluid-Sinapis: Intelligent cloud native cache management** (N/A)
 - **Kubernetes v1.38: kubectl user preferences (kuberc) are now stable** (N/A)
@@ -27,9 +29,6 @@
 - **Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes** (N/A)
 - **Go beyond the diff to catch breaking changes before they merge** (2026-12-17)
   > As teams write more code with AI agents, more merge requests reach review every day, and AI code review gives each one a first pass. Most AI code revi
-- **Find and remove risky agent skills with Skill Analyzer** (2026-12-17)
-  > In agentic development, you decide what your coding agents can access, and agent skill files (SKILL.md) tell them what to do with it. If a skill has m
-- **Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files** (N/A)
 
 ## Connessioni con Pokefinance
 

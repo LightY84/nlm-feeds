@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #254
-**Data:** 2026-12-22 | **Ciclo:** 254 | **Articoli analizzati:** 1509
+# Security & Hacking — Sintesi Socratica #255
+**Data:** 2026-12-22 | **Ciclo:** 255 | **Articoli analizzati:** 1515
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Apple patches MobileBackup zero-day flaw exploited in attacks** (N/A)
+- **US charges ShinyHunters members with operating BreachForums hacker forum** (N/A)
+- **Yazio data breach exposes personal data of 26.5 million users** (N/A)
+- **Vercel removes 9,100 malicious AI skills stealing Windows credentials** (N/A)
+- **USPS confirms cyberattack after 'The Cabal' claims data theft** (N/A)
+- **Ivanti shuts down ITSM cloud services after AI-driven cyberattack** (N/A)
 - **Coinbase discloses vendor data breach exposing KYC verification info** (N/A)
 - **Nestlé data breach exposed information of 1 million accounts** (N/A)
-- **European railway operator Eurostar discloses data breach** (N/A)
-- **AI-Powered ARTEX attacks target US chipmakers, federal agencies** (N/A)
-- **LastPass warns of new phishing attacks targeting master passwords** (N/A)
-- **Coinbase data breach exposes customer KYC verification information** (N/A)
-- **Hacker sentenced for Russian-backed attacks on U.S. energy sector** (N/A)
-- **Missing Hacker’s Escape Takes Him from New Hampshire to Russia** (N/A)
 
 ## Connessioni con Pokefinance
 
