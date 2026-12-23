@@ -1,5 +1,5 @@
-# AI & System Design — Sintesi Socratica #255
-**Data:** 2026-12-22 | **Ciclo:** 255 | **Articoli analizzati:** 265
+# AI & System Design — Sintesi Socratica #256
+**Data:** 2026-12-23 | **Ciclo:** 256 | **Articoli analizzati:** 265
 
 ## Stato attuale della conoscenza
 

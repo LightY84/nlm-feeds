@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #255
-**Data:** 2026-12-22 | **Ciclo:** 255 | **Articoli analizzati:** 1515
+# Security & Hacking — Sintesi Socratica #256
+**Data:** 2026-12-23 | **Ciclo:** 256 | **Articoli analizzati:** 1521
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **W3C resets all account passwords after hackers breach its systems** (N/A)
+- **ServiceNow warns of AI Platform zero-day exploited in attacks** (N/A)
+- **Insurance giant Sompo warns of breach exposing 27.6 million records** (N/A)
+- **InfraTrust warns of exploited network device flaws, AI-powered attacks** (N/A)
+- **Game marketplace itch.io discloses data breach affecting early users** (N/A)
+- **Financial services giant Voya discloses data breach affecting advisors** (N/A)
 - **Apple patches MobileBackup zero-day flaw exploited in attacks** (N/A)
 - **US charges ShinyHunters members with operating BreachForums hacker forum** (N/A)
-- **Yazio data breach exposes personal data of 26.5 million users** (N/A)
-- **Vercel removes 9,100 malicious AI skills stealing Windows credentials** (N/A)
-- **USPS confirms cyberattack after 'The Cabal' claims data theft** (N/A)
-- **Ivanti shuts down ITSM cloud services after AI-driven cyberattack** (N/A)
-- **Coinbase discloses vendor data breach exposing KYC verification info** (N/A)
-- **Nestlé data breach exposed information of 1 million accounts** (N/A)
 
 ## Connessioni con Pokefinance
 
