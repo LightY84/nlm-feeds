@@ -1,6 +1,24 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-23
+
+### [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/)
+*Tue, 22 De*
+
+A seccomp profile restricts which system
+calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile
+from an OCI registry, the same way it pulls its container images. With the
+alpha SecurityProfileO...
+
+---
+### [Remediating CVEs across the stack](https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/)
+*Wed, 23 De*
+
+Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...
+
+---
+
 ## Aggiornamento 2026-12-22
 
 ### [KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City](https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/)
