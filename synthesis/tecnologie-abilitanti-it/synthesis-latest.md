@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #256
-**Data:** 2026-12-23 | **Ciclo:** 256 | **Articoli analizzati:** 553
+# Tecnologie Abilitanti IT — Sintesi Socratica #257
+**Data:** 2026-12-24 | **Ciclo:** 257 | **Articoli analizzati:** 554
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,7 @@
 
 ## Articoli recenti dai feed
 
+- **Kubernetes v1.38: Per-Pod PID Limits in Alpha** (N/A)
 - **Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)** (N/A)
 - **Remediating CVEs across the stack** (N/A)
 - **KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City** (N/A)
@@ -26,8 +27,6 @@
 - **Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run** (N/A)
 - **Fluid-Sinapis: Intelligent cloud native cache management** (N/A)
 - **Kubernetes v1.38: kubectl user preferences (kuberc) are now stable** (N/A)
-- **What's new in Git 2.98.0?** (2026-12-21)
-  > The Git project released Git 2.98.0 on December 21, 2026. Let's look at some of the highlights of the release, including contributions from the <a hre
 
 ## Connessioni con Pokefinance
 

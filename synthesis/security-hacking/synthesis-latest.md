@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #256
-**Data:** 2026-12-23 | **Ciclo:** 256 | **Articoli analizzati:** 1521
+# Security & Hacking — Sintesi Socratica #257
+**Data:** 2026-12-24 | **Ciclo:** 257 | **Articoli analizzati:** 1527
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **MongoDB warns of critical flaw enabling admin password resets** (N/A)
+- **Casio says Yotpo breach exposed 1.35 million customer records** (N/A)
+- **Australian agencies pause online services over holidays to thwart hackers** (N/A)
+- **KFC Japan warns of data breach affecting up to 17.45 million customers** (N/A)
+- **PaperCut NG, MF servers targeted in AI-assisted zero-day attacks** (N/A)
+- **Microsoft shares mitigations for unpatched Windows SMB flaw** (N/A)
 - **W3C resets all account passwords after hackers breach its systems** (N/A)
 - **ServiceNow warns of AI Platform zero-day exploited in attacks** (N/A)
-- **Insurance giant Sompo warns of breach exposing 27.6 million records** (N/A)
-- **InfraTrust warns of exploited network device flaws, AI-powered attacks** (N/A)
-- **Game marketplace itch.io discloses data breach affecting early users** (N/A)
-- **Financial services giant Voya discloses data breach affecting advisors** (N/A)
-- **Apple patches MobileBackup zero-day flaw exploited in attacks** (N/A)
-- **US charges ShinyHunters members with operating BreachForums hacker forum** (N/A)
 
 ## Connessioni con Pokefinance
 
