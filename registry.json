@@ -1519,7 +1519,10 @@
     "9dfef9b7b886",
     "91447f062442",
     "6e8ab6a735f1",
-    "cde58866c80d"
+    "cde58866c80d",
+    "46a41029fad9",
+    "8d5a99c6af3d",
+    "b97b8512c15e"
   ],
   "programming-architecture": [
     "3f9e47644df7",
@@ -2138,7 +2141,8 @@
     "cf703b858c26",
     "c8d792c0022c",
     "f2c38c390d31",
-    "a7db707bc107"
+    "a7db707bc107",
+    "7d2b6bb1a219"
   ],
   "ai-system-design": [
     "aeed5283fa22",

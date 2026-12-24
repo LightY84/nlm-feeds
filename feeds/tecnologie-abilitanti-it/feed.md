@@ -1,6 +1,18 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-24
+
+### [Kubernetes v1.38: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/)
+*Wed, 23 De*
+
+Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their
+own process ID (PID) limits. This builds on the node-level PID limiting that
+has been available since Kubernetes 1.14, filling a gap that cluster operators
+and application developers have felt as workloads have gr...
+
+---
+
 ## Aggiornamento 2026-12-23
 
 ### [Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)](https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/)
