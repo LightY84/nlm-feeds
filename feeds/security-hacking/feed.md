@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-24
 
+### [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
+*Thu, 24 De*
+
+MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
+
+---
+### [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
+*Wed, 23 De*
+
+Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]
+
+---
+### [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
+*Wed, 23 De*
+
+Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]
+
+---
+
+## Aggiornamento 2026-12-24
+
 ### [KFC Japan warns of data breach affecting up to 17.45 million customers](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/)
 *Thu, 24 De*
 
