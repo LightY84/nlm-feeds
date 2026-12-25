@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-25
 
+### [Best of 2026: The AI SOC Question Nobody Asks Until Month Six](https://securityboulevard.com/2026/12/best-of-2026-the-ai-soc-question-nobody-asks-until-month-six/)
+*Fri, 25 De*
+
+Building an AI SOC analyst is easy to prototype but difficult to ope...
+
+---
+### [Daily OT Security News: December 25, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-25-2026/)
+*Fri, 25 De*
+
+Daily OT Security News: December 25, 2026 December 25, 2026 daily edition, prepa...
+
+---
+### [Best of 2026: AI Agents Present ‘Insider Threat’ as Rogue Behaviors Bypass Cyber Defenses: Study](https://securityboulevard.com/2026/12/best-of-2026-ai-agents-present-insider-threat-as-rogue-behaviors-bypass-cyber-defenses-study/)
+*Fri, 25 De*
+
+Editor&#8217;s note: Originally published March 13, 2026, this was o...
+
+---
+
+## Aggiornamento 2026-12-25
+
 ### [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
 *Fri, 25 De*
 
