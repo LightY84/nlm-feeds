@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-25
+
+### [Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/)
+*Fri, 25 De*
+
+Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]
+
+---
+### [Singapore healthcare data breach impacts 1.1 million people](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/)
+*Thu, 24 De*
+
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
+
+---
+### [Will AI Replace Low-Code and No-Code Platforms in 2027? What Business Leaders Should Prepare For](https://securityboulevard.com/2026/12/will-ai-replace-low-code-and-no-code-platforms-in-2027-what-business-leaders-should-prepare-for/)
+*Fri, 25 De*
+
+AI can already turn a plain...
+
+---
+
 ## Aggiornamento 2026-12-24
 
 ### [MongoDB warns of critical flaw enabling admin password resets](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/)
