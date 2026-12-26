@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #258
-**Data:** 2026-12-25 | **Ciclo:** 258 | **Articoli analizzati:** 1533
+# Security & Hacking — Sintesi Socratica #259
+**Data:** 2026-12-26 | **Ciclo:** 259 | **Articoli analizzati:** 1539
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack** (N/A)
+- **Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks** (N/A)
+- **PCI DSS ASV Scans vs. Penetration Testing: What Does Your Security Program Actually Need?** (N/A)
+- **Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals** (N/A)
+- **Kali Linux 2026.4 released with 5 new tools, GNOME 51** (N/A)
+- **Daily OT Security News: December 26, 2026** (N/A)
 - **Best of 2026: The AI SOC Question Nobody Asks Until Month Six** (N/A)
 - **Daily OT Security News: December 25, 2026** (N/A)
-- **Best of 2026: AI Agents Present ‘Insider Threat’ as Rogue Behaviors Bypass Cyber Defenses: Study** (N/A)
-- **Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux** (N/A)
-- **Singapore healthcare data breach impacts 1.1 million people** (N/A)
-- **Will AI Replace Low-Code and No-Code Platforms in 2027? What Business Leaders Should Prepare For** (N/A)
-- **MongoDB warns of critical flaw enabling admin password resets** (N/A)
-- **Casio says Yotpo breach exposed 1.35 million customer records** (N/A)
 
 ## Connessioni con Pokefinance
 
