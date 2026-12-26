@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-26
+
+### [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
+*Sat, 26 De*
+
+Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
+
+---
+### [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+*Sat, 26 De*
+
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
+
+---
+### [Daily OT Security News: December 26, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-26-2026/)
+*Sat, 26 De*
+
+Daily OT Security News: December 26, 2026 December 26, 2026 daily edition, prepa...
+
+---
+
 ## Aggiornamento 2026-12-25
 
 ### [Best of 2026: The AI SOC Question Nobody Asks Until Month Six](https://securityboulevard.com/2026/12/best-of-2026-the-ai-soc-question-nobody-asks-until-month-six/)
