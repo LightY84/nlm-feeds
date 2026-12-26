@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-26
 
+### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
+*Sat, 26 De*
+
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
+
+---
+### [Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks](https://securityboulevard.com/2026/12/best-of-2026-anthropic-microsoft-mcp-server-flaws-shine-a-light-on-ai-security-risks/)
+*Sat, 26 De*
+
+<img alt="AI technology, security, AI security, visibility, insights, security platform, Arctic Wolf, zero-trust encrypted AI Trend Micro cybersecurity poverty line, data-centric, SUSE cloud Wiz Torq AirTag Skyhawk SASE security cloud security visibility PwC Survey Finds C-Level Execs Now Vi...
+
+---
+### [PCI DSS ASV Scans vs. Penetration Testing: What Does Your Security Program Actually Need?](https://securityboulevard.com/2026/12/pci-dss-asv-scans-vs-penetration-testing-what-does-your-security-program-actually-need/)
+*Sat, 26 De*
+
+Organisations that handle paym...
+
+---
+
+## Aggiornamento 2026-12-26
+
 ### [Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals](https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/)
 *Sat, 26 De*
 
