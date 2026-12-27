@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #259
-**Data:** 2026-12-26 | **Ciclo:** 259 | **Articoli analizzati:** 1539
+# Security & Hacking — Sintesi Socratica #260
+**Data:** 2026-12-27 | **Ciclo:** 260 | **Articoli analizzati:** 1545
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Vodafone data breach exposes banking details of some UK customers** (N/A)
+- **Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure** (N/A)
+- **Windows SMB Signing Flaw Has No Patch Yet: Which Workaround to Use** (N/A)
+- **Rogers warns of data breach impacting internet and TV customers** (N/A)
+- **Daily OT Security News: December 27, 2026** (N/A)
+- **Best of 2026: Iran Has One Card Left—It’s Pointed at Your Network** (N/A)
 - **Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack** (N/A)
 - **Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks** (N/A)
-- **PCI DSS ASV Scans vs. Penetration Testing: What Does Your Security Program Actually Need?** (N/A)
-- **Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals** (N/A)
-- **Kali Linux 2026.4 released with 5 new tools, GNOME 51** (N/A)
-- **Daily OT Security News: December 26, 2026** (N/A)
-- **Best of 2026: The AI SOC Question Nobody Asks Until Month Six** (N/A)
-- **Daily OT Security News: December 25, 2026** (N/A)
 
 ## Connessioni con Pokefinance
 
