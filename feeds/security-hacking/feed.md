@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-27
+
+### [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
+*Sun, 27 De*
+
+Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
+
+---
+### [Daily OT Security News: December 27, 2026](https://securityboulevard.com/2026/12/daily-ot-security-news-december-27-2026/)
+*Sun, 27 De*
+
+Daily OT Security News: December 27, 2026 December 27, 2026 weekend edition, pre...
+
+---
+### [Best of 2026: Iran Has One Card Left—It’s Pointed at Your Network](https://securityboulevard.com/2026/12/best-of-2026-iran-has-one-card-left-its-pointed-at-your-network/)
+*Sun, 27 De*
+
+Editor&#8217;s note: Originally published February 28, 2026, this wa...
+
+---
+
 ## Aggiornamento 2026-12-26
 
 ### [Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/)
