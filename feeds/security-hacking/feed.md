@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-27
 
+### [Vodafone data breach exposes banking details of some UK customers](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/)
+*Sun, 27 De*
+
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
+
+---
+### [Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure](https://securityboulevard.com/2026/12/best-of-2026-shinyhunters-claims-responsibility-for-breach-of-edtech-company-instructure/)
+*Sun, 27 De*
+
+The prolific extortion group ShinyHun...
+
+---
+### [Windows SMB Signing Flaw Has No Patch Yet: Which Workaround to Use](https://securityboulevard.com/2026/12/windows-smb-signing-flaw-has-no-patch-yet-which-workaround-to-use/)
+*Sun, 27 De*
+
+Micros...
+
+---
+
+## Aggiornamento 2026-12-27
+
 ### [Rogers warns of data breach impacting internet and TV customers](https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/)
 *Sun, 27 De*
 
