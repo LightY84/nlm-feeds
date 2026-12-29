@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #260
-**Data:** 2026-12-27 | **Ciclo:** 260 | **Articoli analizzati:** 1545
+# Security & Hacking — Sintesi Socratica #261
+**Data:** 2026-12-29 | **Ciclo:** 261 | **Articoli analizzati:** 1551
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Blackboard confirms security breach behind global LMS outage** (N/A)
+- **Microsoft Teams now lets admins block custom file extensions** (N/A)
+- **Academic publishing giant Springer Nature hit by cyberattack** (N/A)
+- **HaloPSA urges self-hosted users to go offline amid zero-day attacks** (N/A)
+- **Mistral AI discloses breach, asks users to rotate credentials** (N/A)
+- **Microsoft to disable Exchange Online basic auth by default in January** (N/A)
 - **Vodafone data breach exposes banking details of some UK customers** (N/A)
 - **Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure** (N/A)
-- **Windows SMB Signing Flaw Has No Patch Yet: Which Workaround to Use** (N/A)
-- **Rogers warns of data breach impacting internet and TV customers** (N/A)
-- **Daily OT Security News: December 27, 2026** (N/A)
-- **Best of 2026: Iran Has One Card Left—It’s Pointed at Your Network** (N/A)
-- **Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack** (N/A)
-- **Best of 2026: Anthropic, Microsoft MCP Server Flaws Shine a Light on AI Security Risks** (N/A)
 
 ## Connessioni con Pokefinance
 

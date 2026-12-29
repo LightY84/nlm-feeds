@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #260
-**Data:** 2026-12-27 | **Ciclo:** 260 | **Articoli analizzati:** 554
+# Tecnologie Abilitanti IT — Sintesi Socratica #261
+**Data:** 2026-12-29 | **Ciclo:** 261 | **Articoli analizzati:** 555
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,7 @@
 
 ## Articoli recenti dai feed
 
+- **Policy as code for multi-tenant AI inference with Kyverno and the Gateway API** (N/A)
 - **Kubernetes v1.38: Per-Pod PID Limits in Alpha** (N/A)
 - **Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)** (N/A)
 - **Remediating CVEs across the stack** (N/A)
@@ -26,7 +27,6 @@
 - **CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3** (N/A)
 - **Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run** (N/A)
 - **Fluid-Sinapis: Intelligent cloud native cache management** (N/A)
-- **Kubernetes v1.38: kubectl user preferences (kuberc) are now stable** (N/A)
 
 ## Connessioni con Pokefinance
 
