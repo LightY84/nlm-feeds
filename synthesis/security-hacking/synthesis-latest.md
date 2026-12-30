@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #261
-**Data:** 2026-12-29 | **Ciclo:** 261 | **Articoli analizzati:** 1551
+# Security & Hacking — Sintesi Socratica #262
+**Data:** 2026-12-30 | **Ciclo:** 262 | **Articoli analizzati:** 1557
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Hackers exploit critical RCE flaw in ByteDance AI agent** (N/A)
+- **CISA confirms SonicWall auth bypass now exploited in attacks** (N/A)
+- **Citrix discloses breach, urges customers to rotate credentials** (N/A)
+- **Wyoming declares state of emergency after flood of cyberattacks** (N/A)
+- **Google confirms hackers stole Gemini 4 AI model code in breach** (N/A)
+- **Red Hat takes Ansible Galaxy offline following security breach** (N/A)
 - **Blackboard confirms security breach behind global LMS outage** (N/A)
 - **Microsoft Teams now lets admins block custom file extensions** (N/A)
-- **Academic publishing giant Springer Nature hit by cyberattack** (N/A)
-- **HaloPSA urges self-hosted users to go offline amid zero-day attacks** (N/A)
-- **Mistral AI discloses breach, asks users to rotate credentials** (N/A)
-- **Microsoft to disable Exchange Online basic auth by default in January** (N/A)
-- **Vodafone data breach exposes banking details of some UK customers** (N/A)
-- **Best of 2026: ShinyHunters Claims Responsibility for Breach of EdTech Company Instructure** (N/A)
 
 ## Connessioni con Pokefinance
 

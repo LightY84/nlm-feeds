@@ -1,5 +1,5 @@
-# Programming & Architecture — Sintesi Socratica #261
-**Data:** 2026-12-29 | **Ciclo:** 261 | **Articoli analizzati:** 62
+# Programming & Architecture — Sintesi Socratica #262
+**Data:** 2026-12-30 | **Ciclo:** 262 | **Articoli analizzati:** 62
 
 ## Stato attuale della conoscenza
 
