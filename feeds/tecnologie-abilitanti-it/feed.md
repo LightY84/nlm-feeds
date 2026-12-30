@@ -1,6 +1,21 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2026-12-30
+
+### [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/)
+*Tue, 29 De*
+
+Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes <a href="https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapsh...
+
+---
+### [6 Best Tools to Pair with Claude Code](https://www.docker.com/blog/best-tools-claude-code/)
+*Wed, 30 De*
+
+Six tools that make Claude Code safer and more effective, with install commands: Docker Sandboxes, Context7, LSP plugins, Playwright MCP, gh, and ccusage.
+
+---
+
 ## Aggiornamento 2026-12-29
 
 ### [Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails](https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/)
