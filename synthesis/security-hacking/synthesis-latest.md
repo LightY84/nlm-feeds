@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #262
-**Data:** 2026-12-30 | **Ciclo:** 262 | **Articoli analizzati:** 1557
+# Security & Hacking — Sintesi Socratica #263
+**Data:** 2026-12-31 | **Ciclo:** 263 | **Articoli analizzati:** 1563
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **26-year-old Linux glibc flaw gives hackers root on most distros** (N/A)
+- **Coinbase says Christmas Day hack didn't affect customer funds** (N/A)
+- **New BunkerBuster Linux kernel flaw lets attackers bypass firewalls** (N/A)
+- **Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes** (N/A)
+- **Apache Software Foundation discloses breach, resets credentials** (N/A)
+- **Webinar: Why protecting passwords is no longer enough** (N/A)
 - **Hackers exploit critical RCE flaw in ByteDance AI agent** (N/A)
 - **CISA confirms SonicWall auth bypass now exploited in attacks** (N/A)
-- **Citrix discloses breach, urges customers to rotate credentials** (N/A)
-- **Wyoming declares state of emergency after flood of cyberattacks** (N/A)
-- **Google confirms hackers stole Gemini 4 AI model code in breach** (N/A)
-- **Red Hat takes Ansible Galaxy offline following security breach** (N/A)
-- **Blackboard confirms security breach behind global LMS outage** (N/A)
-- **Microsoft Teams now lets admins block custom file extensions** (N/A)
 
 ## Connessioni con Pokefinance
 
