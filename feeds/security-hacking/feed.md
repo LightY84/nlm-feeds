@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2026-12-31
 
+### [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
+*Thu, 31 De*
+
+A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]
+
+---
+### [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
+*Tue, 29 De*
+
+PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
+
+---
+### [Best of 2026: The Lock, Not the Alarm: How Palo Alto’s Koi Acquisition Rewrites Endpoint Security](https://securityboulevard.com/2026/12/best-of-2026-the-lock-not-the-alarm-how-palo-altos-koi-acquisition-rewrites-endpoint-security/)
+*Thu, 31 De*
+
+Editor&#8217;s note: Originally published February 18, 2026, this wa...
+
+---
+
+## Aggiornamento 2026-12-31
+
 ### [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 *Thu, 31 De*
 
