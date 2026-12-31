@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #263
-**Data:** 2026-12-31 | **Ciclo:** 263 | **Articoli analizzati:** 1563
+# Security & Hacking — Sintesi Socratica #264
+**Data:** 2026-12-31 | **Ciclo:** 264 | **Articoli analizzati:** 1569
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **New Vim flaw allows Linux, macOS command execution when opening files** (N/A)
+- **PaperCut patches seven flaws exploited in zero-day attacks** (N/A)
+- **Best of 2026: The Lock, Not the Alarm: How Palo Alto’s Koi Acquisition Rewrites Endpoint Security** (N/A)
+- **Anthropic confirms failed cyberattacks amid Google AI breach** (N/A)
+- **Vail Resorts data breach exposed personal info of 8.9 million guests** (N/A)
+- **Zoho confirms data breach after hackers compromise employee accounts** (N/A)
 - **26-year-old Linux glibc flaw gives hackers root on most distros** (N/A)
 - **Coinbase says Christmas Day hack didn't affect customer funds** (N/A)
-- **New BunkerBuster Linux kernel flaw lets attackers bypass firewalls** (N/A)
-- **Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes** (N/A)
-- **Apache Software Foundation discloses breach, resets credentials** (N/A)
-- **Webinar: Why protecting passwords is no longer enough** (N/A)
-- **Hackers exploit critical RCE flaw in ByteDance AI agent** (N/A)
-- **CISA confirms SonicWall auth bypass now exploited in attacks** (N/A)
 
 ## Connessioni con Pokefinance
 
