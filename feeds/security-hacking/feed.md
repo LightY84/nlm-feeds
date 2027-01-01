@@ -1,6 +1,27 @@
 # Security & Hacking — Feed Automatico NLM
 
 
+## Aggiornamento 2027-01-01
+
+### [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
+*Fri, 01 Ja*
+
+A new iOS 27 exploit kit named "d0wnp0ur" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]
+
+---
+### [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/)
+*Thu, 31 De*
+
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]
+
+---
+### [Most-Read Stories of 2026](https://securityboulevard.com/2027/01/most-read-stories-of-2026/)
+*Fri, 01 Ja*
+
+</...
+
+---
+
 ## Aggiornamento 2026-12-31
 
 ### [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)

@@ -1,6 +1,18 @@
 # Tecnologie Abilitanti IT — Feed Automatico NLM
 
 
+## Aggiornamento 2027-01-01
+
+### [Kubernetes v1.38: Reporting Node Drain Progress](https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/)
+*Thu, 31 De*
+
+When a Kubernetes administrator runs kubectl drain on a Node, the operation is
+visible through the command's output. There are also signs that the Node is
+cordoned and that Pods are being evicted, but there is no clear signal showing
+when the command completes or whether a drain i...
+
+---
+
 ## Aggiornamento 2026-12-30
 
 ### [Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations](https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/)
