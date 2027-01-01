@@ -3,6 +3,27 @@
 
 ## Aggiornamento 2027-01-01
 
+### [Best of 2026: AI Agents Used by Railway Breach Systems of Rival Primcloud](https://securityboulevard.com/2027/01/best-of-2026-ai-agents-used-by-railway-breach-systems-of-rival-primcloud/)
+*Fri, 01 Ja*
+
+AI agents being run through internal tests by cloud platform provider Rai...
+
+---
+### [Containment playbooks that limit blast radius: isolating hosts, accounts and segments in the right order](https://securityboulevard.com/2027/01/containment-playbooks-that-limit-blast-radius-isolating-hosts-accounts-and-segments-in-the-right-order/)
+*Fri, 01 Ja*
+
+Containment ...
+
+---
+### [Countering AI with AI: How NSFOCUS WAF Builds a New Line of Defense Against Autonomous AI Intrusions](https://securityboulevard.com/2027/01/countering-ai-with-ai-how-nsfocus-waf-builds-a-new-line-of-defense-against-autonomous-ai-intrusions/)
+*Fri, 01 Ja*
+
+<img alt="Countering AI with AI: How NSFOCUS WAF Builds a New Line of Defense Against Autonomous AI Intrusions - NSFOCUS" class="attachment-large size-large wp-post-image" height="800" src="https://securityboulevard.com/wp-content/uploads/2027/01/WAF-1024x1024.png" style="margin-bottom: 0px;...
+
+---
+
+## Aggiornamento 2027-01-01
+
 ### [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/)
 *Fri, 01 Ja*
 
