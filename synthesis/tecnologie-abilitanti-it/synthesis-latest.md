@@ -1,5 +1,5 @@
-# Tecnologie Abilitanti IT — Sintesi Socratica #264
-**Data:** 2026-12-31 | **Ciclo:** 264 | **Articoli analizzati:** 558
+# Tecnologie Abilitanti IT — Sintesi Socratica #265
+**Data:** 2027-01-02 | **Ciclo:** 265 | **Articoli analizzati:** 559
 
 ## Stato attuale della conoscenza
 
@@ -19,6 +19,7 @@
 
 ## Articoli recenti dai feed
 
+- **Kubernetes v1.38: Reporting Node Drain Progress** (N/A)
 - **Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations** (N/A)
 - **6 Best Tools to Pair with Claude Code** (N/A)
 - **Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails** (N/A)
@@ -26,7 +27,6 @@
 - **Kubernetes v1.38: Per-Pod PID Limits in Alpha** (N/A)
 - **Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)** (N/A)
 - **Remediating CVEs across the stack** (N/A)
-- **KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City** (N/A)
 
 ## Connessioni con Pokefinance
 

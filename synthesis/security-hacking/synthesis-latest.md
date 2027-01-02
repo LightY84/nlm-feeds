@@ -1,5 +1,5 @@
-# Security & Hacking — Sintesi Socratica #264
-**Data:** 2026-12-31 | **Ciclo:** 264 | **Articoli analizzati:** 1569
+# Security & Hacking — Sintesi Socratica #265
+**Data:** 2027-01-02 | **Ciclo:** 265 | **Articoli analizzati:** 1575
 
 ## Stato attuale della conoscenza
 
@@ -20,14 +20,14 @@
 
 ## Articoli recenti dai feed
 
+- **Best of 2026: AI Agents Used by Railway Breach Systems of Rival Primcloud** (N/A)
+- **Containment playbooks that limit blast radius: isolating hosts, accounts and segments in the right order** (N/A)
+- **Countering AI with AI: How NSFOCUS WAF Builds a New Line of Defense Against Autonomous AI Intrusions** (N/A)
+- **New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies** (N/A)
+- **Virginia declares state of emergency over escalating AI cyberattacks** (N/A)
+- **Most-Read Stories of 2026** (N/A)
 - **New Vim flaw allows Linux, macOS command execution when opening files** (N/A)
 - **PaperCut patches seven flaws exploited in zero-day attacks** (N/A)
-- **Best of 2026: The Lock, Not the Alarm: How Palo Alto’s Koi Acquisition Rewrites Endpoint Security** (N/A)
-- **Anthropic confirms failed cyberattacks amid Google AI breach** (N/A)
-- **Vail Resorts data breach exposed personal info of 8.9 million guests** (N/A)
-- **Zoho confirms data breach after hackers compromise employee accounts** (N/A)
-- **26-year-old Linux glibc flaw gives hackers root on most distros** (N/A)
-- **Coinbase says Christmas Day hack didn't affect customer funds** (N/A)
 
 ## Connessioni con Pokefinance
 
